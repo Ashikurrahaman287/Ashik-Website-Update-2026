@@ -4,19 +4,6 @@ import { CheckCircle2 } from 'lucide-react';
 
 const experiences = [
   {
-    company: 'SpudPay',
-    role: 'Founder & CEO',
-    period: '2025 – Present',
-    tag: 'Current',
-    color: '#00D4FF',
-    achievements: [
-      'Building institutional-grade blockchain infrastructure for global cross-border payments',
-      'Leading product architecture for a blockchain-based Mobile Financial Service (MFS)',
-      'Developing C2C, B2C, and B2B transaction protocols with crypto gateway integration',
-      'Overseeing full-stack engineering, partnerships, and fundraising strategy',
-    ],
-  },
-  {
     company: 'AscendEx Exchange',
     role: 'Business Executive',
     period: 'Aug 2025 – Apr 2026',
@@ -67,25 +54,12 @@ const experiences = [
       'Supporting cross-sector technology innovation and governance',
     ],
   },
-  {
-    company: 'Arcane Group',
-    role: 'Advisor',
-    period: '2025 – Present',
-    tag: 'Advisory',
-    color: '#94A3B8',
-    achievements: [
-      'Advising an innovative investment firm focused on sustainable growth and natural living ventures',
-      'Providing Web3 and blockchain product strategy guidance',
-      'Supporting portfolio companies on go-to-market and partnership development',
-    ],
-  },
 ];
 
 const tagColors: Record<string, string> = {
   Current: 'bg-[#00D4FF]/10 text-[#00D4FF] border-[#00D4FF]/20',
   Exchange: 'bg-[#6366F1]/10 text-[#6366F1] border-[#6366F1]/20',
   Board: 'bg-[#22C55E]/10 text-[#22C55E] border-[#22C55E]/20',
-  Advisory: 'bg-[#94A3B8]/10 text-[#94A3B8] border-[#94A3B8]/20',
 };
 
 function TimelineItem({ exp, index }: { exp: typeof experiences[0]; index: number }) {

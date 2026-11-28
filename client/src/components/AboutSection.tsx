@@ -3,10 +3,10 @@ import { useRef } from 'react';
 import { Building2, Coins, Code2, Users } from 'lucide-react';
 
 const highlights = [
-  { icon: Building2, label: 'Co-Founder', value: 'SpudPay', color: 'text-[#00D4FF]' },
+  { icon: Building2, label: 'Expertise', value: 'System Architect', color: 'text-[#00D4FF]' },
   { icon: Coins, label: 'Board Member', value: 'AGT Venture', color: 'text-[#6366F1]' },
   { icon: Code2, label: 'Full-Stack', value: 'Blockchain Engineer', color: 'text-[#22C55E]' },
-  { icon: Users, label: 'CEO', value: 'Spudblocks', color: 'text-[#00D4FF]' },
+  { icon: Users, label: 'Leadership', value: 'Business Executive', color: 'text-[#00D4FF]' },
 ];
 
 export default function AboutSection() {
@@ -25,42 +25,24 @@ export default function AboutSection() {
         >
           <p className="text-[#00D4FF] text-sm font-semibold uppercase tracking-widest mb-3">About</p>
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-4" style={{ letterSpacing: '-0.02em' }}>
-            Web3 Founder & Builder
+            System Architect & Business Executive
           </h2>
           <div className="w-16 h-0.5 bg-[#00D4FF] mx-auto" />
         </motion.div>
 
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
-          {/* Left - Bio */}
+        <div className="max-w-4xl mx-auto">
           <motion.div
-            initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, x: -30 }}
-            animate={isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: -30 }}
+            className="grid sm:grid-cols-2 gap-4 text-center"
+            initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, y: 20 }}
+            animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
             transition={{ duration: 0.7, delay: 0.1 }}
-          >
-            <p className="text-[#94A3B8] text-lg leading-relaxed mb-6">
-              I'm <span className="text-white font-semibold">Ashikur Rahaman</span>, a blockchain engineer and Web3 executive with 7+ years building institutional-grade products and strategic partnerships across global crypto markets.
-            </p>
-            <p className="text-[#94A3B8] text-lg leading-relaxed mb-6">
-              As <span className="text-[#00D4FF] font-semibold">Co-Founder of Spudpay</span>, I'm building a cross-border blockchain payment infrastructure designed for real-world adoption. I also serve as CEO of SpudBlocks, Board Member of AGT Venture — backed by <span className="text-white font-semibold">$115.1M from Zhou Group</span> — and Advisor at Arcane Group.
-            </p>
-            <p className="text-[#94A3B8] text-lg leading-relaxed">
-              My expertise spans Solidity smart contracts, DeFi protocols, full-stack dApp development, exchange business development, and community scaling. I've delivered 50+ blockchain projects and helped grow exchange communities to <span className="text-white font-semibold">220K+ members</span>.
-            </p>
-          </motion.div>
-
-          {/* Right - Highlights */}
-          <motion.div
-            className="grid grid-cols-2 gap-4"
-            initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, x: 30 }}
-            animate={isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: 30 }}
-            transition={{ duration: 0.7, delay: 0.2 }}
           >
             {highlights.map((item, i) => {
               const Icon = item.icon;
               return (
                 <div
                   key={i}
-                  className="p-6 rounded-2xl bg-[#0A0F1C] border border-[#1F2937] hover:border-[#00D4FF]/30 transition-all group"
+                  className="p-6 rounded-2xl bg-[#0A0F1C] border border-[#1F2937] hover:border-[#00D4FF]/30 transition-all group flex flex-col items-center"
                   data-testid={`card-about-${item.label.toLowerCase().replace(/\s+/g, '-')}`}
                 >
                   <div className={`mb-3 ${item.color}`}>
@@ -72,7 +54,7 @@ export default function AboutSection() {
               );
             })}
 
-            <div className="col-span-2 p-6 rounded-2xl bg-gradient-to-r from-[#00D4FF]/10 to-[#6366F1]/10 border border-[#00D4FF]/20">
+            <div className="sm:col-span-2 p-6 rounded-2xl bg-gradient-to-r from-[#00D4FF]/10 to-[#6366F1]/10 border border-[#00D4FF]/20 text-center">
               <p className="text-[#64748B] text-xs font-medium uppercase tracking-wider mb-2">Contact</p>
               <a
                 href="mailto:Ashik@SpudBlocks.com"

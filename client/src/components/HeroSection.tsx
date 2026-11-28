@@ -36,7 +36,8 @@ function AnimatedCounter({ end, prefix = '', suffix = '', duration = 2500, start
       const tick = (now: number) => {
         if (startTime === null) startTime = now;
         const progress = Math.min((now - startTime) / duration, 1);
-        const value = Math.floor(easeInOutQuad(progress) * end);
+        const precision = Number.isInteger(end) ? 1 : 10;
+        const value = Math.floor(easeInOutQuad(progress) * end * precision) / precision;
         setCount(value);
         if (progress < 1) {
           rafRef.current = requestAnimationFrame(tick);
@@ -64,12 +65,11 @@ function AnimatedCounter({ end, prefix = '', suffix = '', duration = 2500, start
 }
 
 const stats = [
-  { value: 87,  prefix: '$', suffix: 'M+',  label: 'Venture Capital Backing', stagger: 0 },
+  { value: 1.1, prefix: '$', suffix: 'M',   label: 'Venture Backing',          stagger: 0 },
   { value: 15,  prefix: '',  suffix: 'M+',  label: 'Active Users Served',      stagger: 200 },
   { value: 220, prefix: '',  suffix: 'K+',  label: 'Community Members',        stagger: 400 },
-  { value: 250, prefix: '',  suffix: '+',   label: 'Strategic Partnerships',   stagger: 600 },
-  { value: 50,  prefix: '',  suffix: '+',   label: 'Blockchain Projects',      stagger: 800 },
-  { value: 99,  prefix: '',  suffix: '.9%', label: 'Platform Uptime',          stagger: 1000 },
+  { value: 27,  prefix: '',  suffix: '',    label: 'Partnerships',             stagger: 600 },
+  { value: 20,  prefix: '',  suffix: '',    label: 'Blockchain Projects',      stagger: 800 },
 ];
 
 export default function HeroSection() {
@@ -94,19 +94,6 @@ export default function HeroSection() {
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto w-full">
-        {/* Status badge */}
-        <motion.div
-          className="flex justify-center mb-6 sm:mb-8"
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5 }}
-        >
-          <div className="inline-flex items-center gap-2 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full border border-[#00D4FF]/20 bg-[#00D4FF]/5 text-[#00D4FF] text-xs sm:text-sm font-medium">
-            <span className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-[#22C55E] animate-pulse flex-shrink-0" />
-            Available for Strategic Partnerships
-          </div>
-        </motion.div>
-
         {/* Name & title */}
         <motion.div
           className="text-center mb-4 sm:mb-6"
@@ -122,10 +109,10 @@ export default function HeroSection() {
             Ashikur Rahaman
           </h1>
           <p className="text-lg sm:text-xl md:text-2xl font-semibold text-[#00D4FF] mb-1.5 sm:mb-2">
-            Founder & CEO of SpudPay
+            System Architect & Business Executive
           </p>
           <p className="text-sm sm:text-base md:text-lg text-[#94A3B8] font-medium">
-            Web3 Executive & Full-Stack Blockchain Engineer
+            Architecture, operations, and product development
           </p>
         </motion.div>
 
@@ -137,10 +124,8 @@ export default function HeroSection() {
           transition={{ duration: 0.6, delay: 0.2 }}
           data-testid="text-hero-subtitle"
         >
-          Building institutional-grade blockchain infrastructure for global cross-border payments.
-          7+ years scaling Web3 ventures with{' '}
-          <span className="text-white font-semibold">$87M+ backing</span> and partnerships across{' '}
-          <span className="text-white font-semibold">10+ tier-1 exchanges</span>.
+          Designing robust systems and leading business execution across technology and blockchain.
+          Bringing strategic thinking, operational leadership, and product delivery together.
         </motion.p>
 
         {/* CTAs */}

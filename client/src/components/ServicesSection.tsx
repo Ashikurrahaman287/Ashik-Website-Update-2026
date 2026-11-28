@@ -1,62 +1,44 @@
 import { useRef } from 'react';
 import { motion, useInView, useReducedMotion } from 'framer-motion';
 import {
-  Handshake,
-  Code2,
+  Lightbulb,
   BarChart3,
   Users,
-  Lightbulb,
-  Globe,
+  Code2,
 } from 'lucide-react';
 
 const services = [
   {
-    icon: Handshake,
-    title: 'Web3 Business Development',
+    icon: Lightbulb,
+    title: 'System Architect',
     description:
-      'End-to-end BD strategy for blockchain projects — from exchange listing negotiations and token launch partnerships to investor relations and ecosystem growth.',
-    tags: ['Listing Strategy', 'Token Launches', 'Investor Relations'],
+      'Designing clear, resilient system architectures that connect business goals, technology, and people.',
+    tags: ['Systems Thinking', 'Architecture', 'Strategy'],
     accent: '#00D4FF',
-  },
-  {
-    icon: Code2,
-    title: 'Blockchain Product Engineering',
-    description:
-      'Full-stack dApp and smart contract development. From DeFi protocols and NFT platforms to cross-border payment rails built on EVM-compatible chains.',
-    tags: ['Solidity', 'dApps', 'Smart Contracts', 'DeFi'],
-    accent: '#6366F1',
   },
   {
     icon: BarChart3,
-    title: 'Exchange Partnerships & Listings',
+    title: 'Business Executive',
     description:
-      'Tier-1 exchange partnerships, listing pipeline management, and market-maker introductions. Direct networks across AscendEx, Tapbit, MEXC, and more.',
-    tags: ['CEX Listings', 'Market Making', 'Pipeline Growth'],
-    accent: '#22C55E',
-  },
-  {
-    icon: Users,
-    title: 'Community Building & Management',
-    description:
-      'Growing and managing high-quality Web3 communities at scale. Proven playbook for Telegram, Discord, and Twitter communities exceeding 220K+ active members.',
-    tags: ['Telegram', 'Discord', 'Community Strategy'],
-    accent: '#00D4FF',
-  },
-  {
-    icon: Lightbulb,
-    title: 'Web3 Advisory & Investment',
-    description:
-      'Strategic advisory for early-stage Web3 startups — go-to-market strategy, tokenomics review, partnership brokering, and introductions to institutional capital.',
-    tags: ['Tokenomics', 'GTM Strategy', 'Capital Introductions'],
+      'Turning strategic priorities into measurable outcomes through leadership, planning, and sound decisions.',
+    tags: ['Leadership', 'Business Strategy', 'Growth'],
     accent: '#6366F1',
   },
   {
-    icon: Globe,
-    title: 'Cross-border Payment Solutions',
+    icon: Users,
+    title: 'Operations',
     description:
-      'Designing and implementing blockchain-powered payment infrastructure for remittances, B2B settlements, and crypto-to-fiat corridors across emerging markets.',
-    tags: ['MFS', 'Remittance', 'Crypto Gateway', 'B2B Payments'],
+      'Building dependable operating rhythms, teams, and processes that support consistent delivery at scale.',
+    tags: ['Process Design', 'Team Leadership', 'Execution'],
     accent: '#22C55E',
+  },
+  {
+    icon: Code2,
+    title: 'Product Development',
+    description:
+      'Guiding products from opportunity discovery through architecture, development, and continuous improvement.',
+    tags: ['Product Strategy', 'Development', 'Delivery'],
+    accent: '#00D4FF',
   },
 ];
 
@@ -86,7 +68,7 @@ export default function ServicesSection() {
           </h2>
           <div className="w-16 h-0.5 bg-[#00D4FF] mx-auto mb-4" />
           <p className="text-[#94A3B8] text-base sm:text-lg max-w-2xl mx-auto">
-            Whether you need a strategic partner, a technical co-founder, or an advisor — here's how I bring value.
+            Focused expertise for building strong systems, effective teams, and successful products.
           </p>
         </motion.div>
 
@@ -158,7 +140,7 @@ export default function ServicesSection() {
           transition={{ duration: 0.5, delay: 0.5 }}
         >
           <p className="text-[#64748B] text-sm mb-4">
-            Ready to collaborate? Let's talk about your project.
+            Need a clear plan and strong execution for your next challenge?
           </p>
           <a
             href="#contact"

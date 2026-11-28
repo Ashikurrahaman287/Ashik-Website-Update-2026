@@ -12,7 +12,13 @@ import {
   SiAmazon,
   SiDocker,
   SiGraphql,
-  SiPostgresql
+  SiPostgresql,
+  SiNotion,
+  SiJira,
+  SiSlack,
+  SiSalesforce,
+  SiHubspot,
+  SiAsana,
 } from 'react-icons/si';
 import { motion, useInView, useReducedMotion } from 'framer-motion';
 import { useRef } from 'react';
@@ -22,11 +28,12 @@ const skillCategories = [
     title: 'Core Business Skills',
     icon: Briefcase,
     skills: [
-      { name: 'Business Strategy & Growth Planning', icon: null },
-      { name: 'Sales Leadership & Funnel Management', icon: null },
-      { name: 'Strategic Partnerships & Negotiation', icon: null },
-      { name: 'Blockchain & Web3 Solutions', icon: null },
-      { name: 'Financial Forecasting & Revenue Modeling', icon: null },
+      { name: 'Notion', icon: SiNotion },
+      { name: 'Jira', icon: SiJira },
+      { name: 'Slack', icon: SiSlack },
+      { name: 'Salesforce', icon: SiSalesforce },
+      { name: 'HubSpot', icon: SiHubspot },
+      { name: 'Asana', icon: SiAsana },
     ],
   },
   {

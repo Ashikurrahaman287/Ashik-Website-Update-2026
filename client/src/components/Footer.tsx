@@ -5,7 +5,8 @@ const navLinks = [
   { label: 'About', href: '#about' },
   { label: 'Experience', href: '#experience' },
   { label: 'Ventures', href: '#ventures' },
-  { label: 'Projects', href: '#contract-projects' },
+  { label: 'Expertise', href: '#services' },
+  { label: 'Competencies', href: '#skills' },
   { label: 'Contact', href: '#contact' },
 ];
 
@@ -24,16 +25,19 @@ export default function Footer() {
   };
 
   return (
-    <footer className="py-12 px-6 border-t border-[#1F2937] bg-[#0A0F1C]" data-testid="footer-main">
+    <footer className="pt-14 pb-8 px-6 border-t border-[#1F2937] bg-[#080C15]" data-testid="footer-main">
       <div className="max-w-7xl mx-auto">
-        <div className="flex flex-col md:flex-row items-start justify-between gap-8 mb-10">
+        <div className="grid gap-10 md:grid-cols-[1.4fr_0.8fr_0.8fr] mb-12">
           {/* Brand */}
-          <div className="max-w-xs">
-            <p className="text-lg font-bold text-white mb-2">
+          <div className="max-w-md">
+            <p className="text-xl font-bold text-white mb-3">
               Ashikur <span className="text-[#00D4FF]">Rahaman</span>
             </p>
+            <p className="text-sm text-[#00D4FF] font-medium mb-3">
+              System Architect <span className="text-[#64748B] px-1">·</span> Business Executive
+            </p>
             <p className="text-sm text-[#64748B] leading-relaxed">
-              Founder & CEO of SpudPay. Building institutional-grade blockchain infrastructure for global cross-border payments.
+              Connecting strategy, operations, and product development to build organizations and systems that last.
             </p>
           </div>
 
@@ -75,12 +79,12 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="pt-6 border-t border-[#1F2937] flex flex-col md:flex-row items-center justify-between gap-4">
+        <div className="pt-6 border-t border-[#1F2937] flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-sm text-[#64748B]">
             © 2018–2026 Ashikur Rahaman. All Rights Reserved.
           </p>
-          <p className="text-sm text-[#64748B]">
-            Building the Future of Web3 Payments
+          <p className="text-xs text-[#64748B] uppercase tracking-wider">
+            Architecture <span className="px-1 text-[#00D4FF]">·</span> Operations <span className="px-1 text-[#00D4FF]">·</span> Product
           </p>
         </div>
       </div>

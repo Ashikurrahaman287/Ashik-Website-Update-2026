@@ -6,7 +6,6 @@ const companies = [
   'Tapbit Exchange',
   'Hotbit Exchange',
   'AGT Venture',
-  'Arcane Group',
   'SpudBlocks',
   'Copx AI',
   'Goose Finance',

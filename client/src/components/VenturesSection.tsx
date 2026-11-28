@@ -1,21 +1,9 @@
 import { useRef } from 'react';
 import { motion, useInView, useReducedMotion } from 'framer-motion';
 import spudBlocksLogo from '@assets/Spud Blocks Only Logo Color Full_1762234458919.png';
-import spudpay from '../../../attached_assets/spudpay.jpg';
-import arcaneLogo from '@assets/Black and White Modern Streetwear Sport Logo_1762234382168.png';
 import agtLogo from '@assets/487989397_122221850360195791_7773183041984101712_n_1762234357260.jpg';
 
 const ventures = [
-  {
-    name: 'SpudPay',
-    role: 'Founder & CEO',
-    period: '2025 – Present',
-    tag: 'Active',
-    description:
-      'SpudPay is an innovative financial technology platform that leverages blockchain technology to facilitate seamless cross-border transactions. Designed to transform the way individuals and businesses conduct international payments, SpudPay aims to make these transactions faster, more transparent, and cost-effective. SpudPay is a blockchain-based Mobile Financial Service (MFS) that will redefine the way people handle money — from C2C, B2C, and B2B transactions to crypto gateways, remittances, and digital banking solutions.',
-    logo: spudpay,
-    accent: '#00D4FF',
-  },
   {
     name: 'SpudBlocks',
     role: 'CEO',
@@ -36,22 +24,11 @@ const ventures = [
     logo: agtLogo,
     accent: '#22C55E',
   },
-  {
-    name: 'Arcane Group',
-    role: 'Advisor',
-    period: '2025 – Present',
-    tag: 'Advisory',
-    description:
-      'An innovative investment firm dedicated to empowering and funding businesses that promote natural living, health, and overall well-being. The firm focuses on ventures that align with sustainable growth, organic products, eco-friendly innovation, and holistic health solutions.',
-    logo: arcaneLogo,
-    accent: '#94A3B8',
-  },
 ];
 
 const tagColors: Record<string, string> = {
   Active: 'bg-[#00D4FF]/10 text-[#00D4FF] border-[#00D4FF]/20',
   Board: 'bg-[#22C55E]/10 text-[#22C55E] border-[#22C55E]/20',
-  Advisory: 'bg-[#94A3B8]/10 text-[#94A3B8] border-[#94A3B8]/20',
 };
 
 function VentureCard({ venture, index }: { venture: typeof ventures[0]; index: number }) {

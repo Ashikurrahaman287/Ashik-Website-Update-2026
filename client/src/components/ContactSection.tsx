@@ -49,11 +49,11 @@ export default function ContactSection() {
         >
           <p className="text-[#00D4FF] text-sm font-semibold uppercase tracking-widest mb-3">Get In Touch</p>
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-4" style={{ letterSpacing: '-0.02em' }}>
-            Let's Build the Future of Web3
+            Let's Build What Comes Next
           </h2>
           <div className="w-16 h-0.5 bg-[#00D4FF] mx-auto mb-4" />
           <p className="text-[#94A3B8] text-lg max-w-2xl mx-auto">
-            Whether you're a startup, investor, or fellow innovator — I'm open to partnerships, advisory work, and new opportunities.
+            Bring clarity to complex challenges with system architecture, business leadership, operational focus, and thoughtful product development.
           </p>
         </motion.div>
 
@@ -117,18 +117,19 @@ export default function ContactSection() {
             animate={isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: 30 }}
             transition={{ duration: 0.7, delay: 0.2 }}
           >
-            <div className="p-8 rounded-2xl bg-gradient-to-br from-[#00D4FF]/10 to-[#6366F1]/10 border border-[#00D4FF]/20 h-full flex flex-col justify-between">
+            <div className="p-8 rounded-2xl bg-[#0A0F1C] border border-[#1F2937] h-full flex flex-col justify-between">
               <div>
-                <h3 className="text-xl font-bold text-white mb-4">Open to Opportunities</h3>
+                <p className="text-xs text-[#00D4FF] font-semibold uppercase tracking-widest mb-3">How I Add Value</p>
+                <h3 className="text-2xl font-bold text-white mb-4">Strategy through execution.</h3>
                 <p className="text-[#94A3B8] leading-relaxed mb-6">
-                  Looking for a strategic Web3 partner, blockchain engineer, or executive advisor? I'm actively building partnerships in the DeFi, payments, and exchange space.
+                  Aligning people, processes, and technology to turn ambitious ideas into sustainable outcomes.
                 </p>
                 <ul className="space-y-2 mb-8">
                   {[
-                    'Strategic Partnerships & Listings',
-                    'Blockchain Product Development',
-                    'Web3 Advisory & Investment',
-                    'Cross-border Payment Solutions',
+                    'System Architecture',
+                    'Business Leadership',
+                    'Operational Excellence',
+                    'Product Development',
                   ].map((item) => (
                     <li key={item} className="flex items-center gap-2 text-sm text-[#94A3B8]">
                       <span className="w-1.5 h-1.5 rounded-full bg-[#00D4FF] flex-shrink-0" />

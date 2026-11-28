@@ -57,7 +57,7 @@ export default function Navigation() {
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? 'bg-[#0A0F1C]/90 backdrop-blur-xl border-b border-[#1F2937]/80'
+          ? 'bg-[#F8FAFC]/90 backdrop-blur-xl border-b border-[#E2E8F0]/80'
           : 'bg-transparent'
       }`}
       data-testid="navigation-main"
@@ -67,10 +67,10 @@ export default function Navigation() {
           {/* Logo */}
           <button
             onClick={() => scrollToSection('#hero')}
-            className="text-base sm:text-lg font-bold text-white hover:text-[#00D4FF] transition-colors flex-shrink-0"
+            className="text-base sm:text-lg font-bold text-[#0F172A] hover:text-[#1E3A8A] transition-colors flex-shrink-0"
             data-testid="button-logo"
           >
-            Ashikur <span className="text-[#00D4FF]">Rahaman</span>
+            Ashikur <span className="text-[#1E3A8A]">Rahaman</span>
           </button>
 
           {/* Desktop links */}
@@ -83,21 +83,21 @@ export default function Navigation() {
                   onClick={() => scrollToSection(item.href)}
                   className={`relative px-3 py-1.5 text-sm font-medium rounded-lg transition-all duration-200 ${
                     isActive
-                      ? 'text-white'
-                      : 'text-[#94A3B8] hover:text-white hover:bg-[#ffffff08]'
+                      ? 'text-[#0F172A]'
+                      : 'text-[#475569] hover:text-[#0F172A] hover:bg-[#0F172A08]'
                   }`}
                   data-testid={`link-nav-${item.label.toLowerCase()}`}
                 >
                   {item.label}
                   {isActive && (
-                    <span className="absolute bottom-0 left-3 right-3 h-px bg-[#00D4FF] rounded-full" />
+                    <span className="absolute bottom-0 left-3 right-3 h-px bg-[#1E3A8A] rounded-full" />
                   )}
                 </button>
               );
             })}
             <Button
               size="sm"
-              className="ml-3 bg-[#00D4FF] hover:bg-[#00D4FF]/90 text-[#0A0F1C] font-semibold text-sm px-5 hover:scale-[1.02] transition-all"
+              className="ml-3 bg-[#1E3A8A] hover:bg-[#1E3A8A]/90 text-[#F8FAFC] font-semibold text-sm px-5 hover:scale-[1.02] transition-all"
               onClick={() => scrollToSection('#contact')}
               data-testid="button-nav-cta"
             >
@@ -109,7 +109,7 @@ export default function Navigation() {
           <Button
             size="icon"
             variant="ghost"
-            className="lg:hidden text-white hover:bg-[#1F2937] w-9 h-9"
+            className="lg:hidden text-[#0F172A] hover:bg-[#E2E8F0] w-9 h-9"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             data-testid="button-menu-toggle"
           >
@@ -119,7 +119,7 @@ export default function Navigation() {
 
         {/* Mobile menu */}
         {isMobileMenuOpen && (
-          <div className="lg:hidden mt-3 pb-3 space-y-0.5 border-t border-[#1F2937] pt-3">
+          <div className="lg:hidden mt-3 pb-3 space-y-0.5 border-t border-[#E2E8F0] pt-3">
             {navItems.map((item) => {
               const isActive = activeSection === item.href.slice(1);
               return (
@@ -128,19 +128,19 @@ export default function Navigation() {
                   onClick={() => scrollToSection(item.href)}
                   className={`flex items-center gap-2 w-full text-left text-sm font-medium py-2.5 px-3 rounded-xl transition-all ${
                     isActive
-                      ? 'text-[#00D4FF] bg-[#00D4FF]/8'
-                      : 'text-[#94A3B8] hover:text-white hover:bg-[#111827]'
+                      ? 'text-[#1E3A8A] bg-[#1E3A8A]/8'
+                      : 'text-[#475569] hover:text-[#0F172A] hover:bg-[#FFFFFF]'
                   }`}
                   data-testid={`link-mobile-nav-${item.label.toLowerCase()}`}
                 >
-                  {isActive && <span className="w-1 h-1 rounded-full bg-[#00D4FF] flex-shrink-0" />}
+                  {isActive && <span className="w-1 h-1 rounded-full bg-[#1E3A8A] flex-shrink-0" />}
                   {item.label}
                 </button>
               );
             })}
             <div className="pt-2">
               <Button
-                className="w-full bg-[#00D4FF] hover:bg-[#00D4FF]/90 text-[#0A0F1C] font-semibold"
+                className="w-full bg-[#1E3A8A] hover:bg-[#1E3A8A]/90 text-[#F8FAFC] font-semibold"
                 onClick={() => scrollToSection('#contact')}
               >
                 Hire Me 

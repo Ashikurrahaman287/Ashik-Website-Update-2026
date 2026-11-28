@@ -1,16 +1,17 @@
 # Design Guidelines for Ashikur Rahaman Portfolio Website
 
 ## Design Approach
-**Premium Dark Portfolio with Blockchain Animations** - A sophisticated, single-page portfolio that projects authority and innovation through blockchain-themed visual elements and premium animations.
+**Institutional Light Portfolio** - A sophisticated, single-page portfolio that projects clarity and authority through a restrained alabaster and midnight navy palette.
 
 ## Core Visual Identity
 
 ### Color Palette
-- **Base:** Deep charcoal (#1a1a1a) or navy blue (#0a1628)
-- **Primary Accent:** Electric blue (#00d4ff)
-- **Secondary Accent:** Cool white (#f0f4f8)
-- **Highlight:** Subtle gold (#d4af37) for achievements and key titles
-- **Supporting:** Gradient overlays with blue-to-purple transitions
+- **Background:** Soft alabaster (#F8FAFC)
+- **Card / Surface:** Pure white (#FFFFFF)
+- **Primary Text:** Midnight navy (#0F172A)
+- **Secondary Text:** Slate gray (#475569)
+- **Primary Accent:** Royal navy (#1E3A8A)
+- **Border / Divider:** Light mist (#E2E8F0)
 
 ### Typography
 - **Primary Font:** Inter or Poppins (clean, modern sans-serif)
@@ -49,7 +50,7 @@
 - **Parallax Effects:** Background elements move at different speeds than foreground
 
 ### Interactive Elements
-- **Card Hover:** Glow effect with electric blue border, slight elevation (transform scale 1.02)
+- **Card Hover:** Subtle royal-navy border and slight elevation (transform scale 1.02)
 - **Button Hover:** Pulse animation, gradient shift, smooth color transitions
 - **Skill Cards:** Flip animation on hover revealing additional details or metrics
 - **Stats Counters:** Animated number counting from 0 to target value on scroll into view
@@ -66,11 +67,11 @@
 
 ### Testimonials Section
 - **Layout:** Grid with 2-3 columns (responsive to single column on mobile)
-- **Cards:** Glass-morphism design with subtle border glow
+- **Cards:** Clean white surfaces with subtle light-mist borders
 - **Content Structure per card:**
-  - Large opening quotation mark (electric blue)
+  - Large opening quotation mark (royal navy)
   - Testimonial quote text (italicized, readable size)
-  - Person name (bold, white)
+  - Person name (bold, midnight navy)
   - No images (text-only design with elegant spacing)
 - **People to Feature:**
   - Anndy Lian
@@ -114,15 +115,15 @@
 ## Component Library
 
 ### Cards
-- Glass-morphism background (backdrop-blur-md with rgba background)
+- White surface with subtle translucency where appropriate
 - Subtle border with gradient on hover
 - Rounded corners (rounded-xl)
 - Padding: p-6 to p-8
-- Shadow: Soft glow effect in electric blue on hover
+- Shadow: Soft, subtle elevation on hover
 
 ### Buttons
-- **Primary:** Electric blue with white text, glass background when on images
-- **Secondary:** Border-only with electric blue border
+- **Primary:** Royal navy with white text
+- **Secondary:** Border-only with royal navy border and midnight navy text
 - **States:** Smooth transitions (duration-300), scale on hover (1.05)
 - Backdrop blur (backdrop-blur-sm) when placed on images/backgrounds
 

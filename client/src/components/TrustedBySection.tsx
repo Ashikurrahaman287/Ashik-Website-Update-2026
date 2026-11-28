@@ -23,10 +23,10 @@ export default function TrustedBySection() {
   const shouldReduceMotion = useReducedMotion();
 
   return (
-    <section className="py-16 px-6 border-y border-[#1F2937] overflow-hidden relative" data-testid="section-trusted-by" ref={ref}>
+    <section className="py-16 px-6 border-y border-[#E2E8F0] overflow-hidden relative" data-testid="section-trusted-by" ref={ref}>
       <div className="max-w-7xl mx-auto">
         <motion.p
-          className="text-center text-xs text-[#64748B] font-semibold uppercase tracking-widest mb-8"
+          className="text-center text-xs text-[#475569] font-semibold uppercase tracking-widest mb-8"
           initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, y: 10 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 10 }}
           transition={{ duration: 0.5 }}
@@ -39,7 +39,7 @@ export default function TrustedBySection() {
             {[...companies, ...companies].map((company, index) => (
               <div
                 key={index}
-                className="inline-flex items-center px-5 py-2.5 rounded-full border border-[#1F2937] bg-[#111827] text-[#94A3B8] text-sm font-medium flex-shrink-0 hover:border-[#00D4FF]/30 hover:text-white transition-all"
+                className="inline-flex items-center px-5 py-2.5 rounded-full border border-[#E2E8F0] bg-[#FFFFFF] text-[#475569] text-sm font-medium flex-shrink-0 hover:border-[#1E3A8A]/30 hover:text-[#0F172A] transition-all"
                 data-testid={`badge-company-${company.toLowerCase().replace(/\s+/g, '-')}`}
               >
                 {company}

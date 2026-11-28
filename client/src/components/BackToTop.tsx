@@ -22,7 +22,7 @@ export default function BackToTop() {
         <motion.button
           key="back-to-top"
           onClick={scrollToTop}
-          className="fixed bottom-6 right-6 z-50 w-11 h-11 rounded-xl bg-[#111827] border border-[#1F2937] hover:border-[#00D4FF]/40 hover:bg-[#00D4FF]/10 text-[#94A3B8] hover:text-[#00D4FF] flex items-center justify-center transition-colors shadow-lg"
+          className="fixed bottom-6 right-6 z-50 w-11 h-11 rounded-xl bg-[#FFFFFF] border border-[#E2E8F0] hover:border-[#1E3A8A]/40 hover:bg-[#1E3A8A]/10 text-[#475569] hover:text-[#1E3A8A] flex items-center justify-center transition-colors shadow-lg"
           initial={{ opacity: 0, scale: 0.8, y: 8 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
           exit={{ opacity: 0, scale: 0.8, y: 8 }}

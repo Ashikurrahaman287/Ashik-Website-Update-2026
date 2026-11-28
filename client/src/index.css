@@ -2,79 +2,80 @@
 @tailwind components;
 @tailwind utilities;
 
-/* LIGHT MODE - Premium Navy Theme */
+/* Alabaster and midnight navy institutional light theme */
 :root {
-  --button-outline: rgba(0,212,255, .15);
-  --badge-outline: rgba(0,212,255, .08);
+  color-scheme: light;
+  --button-outline: rgba(30,58,138, .15);
+  --badge-outline: rgba(30,58,138, .08);
 
   /* Automatic computation of border around primary / danger buttons */
   --opaque-button-border-intensity: -8; /* In terms of percentages */
 
   /* Backgrounds applied on top of other backgrounds when hovered/active */
-  --elevate-1: rgba(0,212,255, .04);
-  --elevate-2: rgba(0,212,255, .10);
+  --elevate-1: rgba(30,58,138, .04);
+  --elevate-2: rgba(30,58,138, .10);
 
-  --background: 215 40% 95%;
+  --background: 210 40% 98%;
 
-  --foreground: 215 20% 15%;
+  --foreground: 222 47% 11%;
 
-  --border: 215 25% 75%;
+  --border: 214 32% 91%;
 
-  --card: 215 35% 98%;
+  --card: 0 0% 100%;
 
-  --card-foreground: 215 20% 15%;
+  --card-foreground: 222 47% 11%;
 
-  --card-border: 215 25% 80%;
+  --card-border: 214 32% 91%;
 
-  --sidebar: 215 35% 92%;
+  --sidebar: 210 40% 98%;
 
-  --sidebar-foreground: 215 20% 15%;
+  --sidebar-foreground: 222 47% 11%;
 
-  --sidebar-border: 215 25% 75%;
+  --sidebar-border: 214 32% 91%;
 
-  --sidebar-primary: 195 100% 50%;
+  --sidebar-primary: 221 64% 33%;
 
-  --sidebar-primary-foreground: 215 40% 8%;
+  --sidebar-primary-foreground: 0 0% 100%;
 
-  --sidebar-accent: 215 30% 88%;
+  --sidebar-accent: 210 40% 96%;
 
-  --sidebar-accent-foreground: 215 20% 15%;
+  --sidebar-accent-foreground: 222 47% 11%;
 
-  --sidebar-ring: 195 100% 50%;
+  --sidebar-ring: 221 64% 33%;
 
-  --popover: 215 35% 96%;
+  --popover: 0 0% 100%;
 
-  --popover-foreground: 215 20% 15%;
+  --popover-foreground: 222 47% 11%;
 
-  --popover-border: 215 25% 78%;
+  --popover-border: 214 32% 91%;
 
-  --primary: 195 100% 50%;
+  --primary: 221 64% 33%;
 
-  --primary-foreground: 215 40% 8%;
+  --primary-foreground: 0 0% 100%;
 
-  --secondary: 215 30% 85%;
+  --secondary: 210 40% 96%;
 
-  --secondary-foreground: 215 20% 15%;
+  --secondary-foreground: 222 47% 11%;
 
-  --muted: 215 25% 88%;
+  --muted: 210 40% 96%;
 
-  --muted-foreground: 215 15% 40%;
+  --muted-foreground: 215 16% 34%;
 
-  --accent: 215 30% 90%;
+  --accent: 210 40% 96%;
 
-  --accent-foreground: 215 20% 15%;
+  --accent-foreground: 222 47% 11%;
 
   --destructive: 0 85% 38%;
 
   --destructive-foreground: 0 10% 98%;
 
-  --input: 215 25% 70%;
-  --ring: 195 100% 50%;
-  --chart-1: 195 100% 50%;
-  --chart-2: 280 85% 62%;
-  --chart-3: 45 95% 55%;
-  --chart-4: 160 80% 50%;
-  --chart-5: 330 85% 58%;
+  --input: 214 32% 91%;
+  --ring: 221 64% 33%;
+  --chart-1: 221 64% 33%;
+  --chart-2: 221 54% 43%;
+  --chart-3: 215 16% 34%;
+  --chart-4: 221 44% 53%;
+  --chart-5: 222 47% 11%;
 
   --font-sans: Inter, Poppins, system-ui, -apple-system, sans-serif;
   --font-serif: Georgia, serif;
@@ -122,86 +123,86 @@
   --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 }
 
-.dark {
-  --button-outline: rgba(0,212,255, .15);
-  --badge-outline: rgba(0,212,255, .08);
+:root.dark {
+  --button-outline: rgba(30,58,138, .15);
+  --badge-outline: rgba(30,58,138, .08);
 
-  --opaque-button-border-intensity: 9;  /* In terms of percentages */
+  --opaque-button-border-intensity: -8;  /* In terms of percentages */
 
   /* Backgrounds applied on top of other backgrounds when hovered/active */
-  --elevate-1: rgba(0,212,255, .05);
-  --elevate-2: rgba(0,212,255, .12);
+  --elevate-1: rgba(30,58,138, .04);
+  --elevate-2: rgba(30,58,138, .10);
 
-  --background: 215 45% 6%;
+  --background: 210 40% 98%;
 
-  --foreground: 210 20% 94%;
+  --foreground: 222 47% 11%;
 
-  --border: 215 30% 16%;
+  --border: 214 32% 91%;
 
-  --card: 215 40% 8%;
+  --card: 0 0% 100%;
 
-  --card-foreground: 210 20% 94%;
+  --card-foreground: 222 47% 11%;
 
-  --card-border: 215 35% 12%;
+  --card-border: 214 32% 91%;
 
-  --sidebar: 215 42% 9%;
+  --sidebar: 210 40% 98%;
 
-  --sidebar-foreground: 210 20% 94%;
+  --sidebar-foreground: 222 47% 11%;
 
-  --sidebar-border: 215 35% 14%;
+  --sidebar-border: 214 32% 91%;
 
-  --sidebar-primary: 195 100% 50%;
+  --sidebar-primary: 221 64% 33%;
 
-  --sidebar-primary-foreground: 215 40% 6%;
+  --sidebar-primary-foreground: 0 0% 100%;
 
-  --sidebar-accent: 215 35% 13%;
+  --sidebar-accent: 210 40% 96%;
 
-  --sidebar-accent-foreground: 210 20% 94%;
+  --sidebar-accent-foreground: 222 47% 11%;
 
-  --sidebar-ring: 195 100% 50%;
+  --sidebar-ring: 221 64% 33%;
 
-  --popover: 215 38% 10%;
+  --popover: 0 0% 100%;
 
-  --popover-foreground: 210 20% 94%;
+  --popover-foreground: 222 47% 11%;
 
-  --popover-border: 215 32% 15%;
+  --popover-border: 214 32% 91%;
 
-  --primary: 195 100% 50%;
+  --primary: 221 64% 33%;
 
-  --primary-foreground: 215 40% 6%;
+  --primary-foreground: 0 0% 100%;
 
-  --secondary: 215 32% 15%;
+  --secondary: 210 40% 96%;
 
-  --secondary-foreground: 210 20% 94%;
+  --secondary-foreground: 222 47% 11%;
 
-  --muted: 215 30% 14%;
+  --muted: 210 40% 96%;
 
-  --muted-foreground: 210 15% 68%;
+  --muted-foreground: 215 16% 34%;
 
-  --accent: 215 28% 16%;
+  --accent: 210 40% 96%;
 
-  --accent-foreground: 210 20% 94%;
+  --accent-foreground: 222 47% 11%;
 
   --destructive: 0 75% 42%;
 
   --destructive-foreground: 0 5% 98%;
 
-  --input: 215 30% 30%;
-  --ring: 195 100% 50%;
-  --chart-1: 195 100% 50%;
-  --chart-2: 280 85% 65%;
-  --chart-3: 45 95% 58%;
-  --chart-4: 160 80% 55%;
-  --chart-5: 330 85% 62%;
+  --input: 214 32% 91%;
+  --ring: 221 64% 33%;
+  --chart-1: 221 64% 33%;
+  --chart-2: 221 54% 43%;
+  --chart-3: 215 16% 34%;
+  --chart-4: 221 44% 53%;
+  --chart-5: 222 47% 11%;
 
-  --shadow-2xs: 0px 1px 2px 0px hsl(222 45% 2% / 0.30);
-  --shadow-xs: 0px 1px 3px 0px hsl(222 45% 2% / 0.40);
-  --shadow-sm: 0px 2px 4px -1px hsl(222 45% 2% / 0.35), 0px 1px 2px -1px hsl(222 45% 2% / 0.45);
-  --shadow: 0px 4px 6px -1px hsl(222 45% 2% / 0.40), 0px 2px 4px -1px hsl(222 45% 2% / 0.35);
-  --shadow-md: 0px 6px 12px -2px hsl(222 45% 2% / 0.45), 0px 3px 6px -2px hsl(222 45% 2% / 0.30);
-  --shadow-lg: 0px 10px 20px -4px hsl(222 45% 2% / 0.50), 0px 4px 8px -2px hsl(222 45% 2% / 0.40);
-  --shadow-xl: 0px 20px 30px -8px hsl(222 45% 2% / 0.55), 0px 8px 12px -4px hsl(222 45% 2% / 0.45);
-  --shadow-2xl: 0px 30px 50px -12px hsl(222 45% 2% / 0.60);
+  --shadow-2xs: 0px 1px 2px 0px hsl(210 95% 35% / 0.05);
+  --shadow-xs: 0px 1px 3px 0px hsl(210 95% 35% / 0.08);
+  --shadow-sm: 0px 2px 4px -1px hsl(210 95% 35% / 0.06), 0px 1px 2px -1px hsl(210 95% 35% / 0.10);
+  --shadow: 0px 4px 6px -1px hsl(210 95% 35% / 0.08), 0px 2px 4px -1px hsl(210 95% 35% / 0.06);
+  --shadow-md: 0px 6px 12px -2px hsl(210 95% 35% / 0.10), 0px 3px 6px -2px hsl(210 95% 35% / 0.05);
+  --shadow-lg: 0px 10px 20px -4px hsl(210 95% 35% / 0.12), 0px 4px 8px -2px hsl(210 95% 35% / 0.08);
+  --shadow-xl: 0px 20px 30px -8px hsl(210 95% 35% / 0.15), 0px 8px 12px -4px hsl(210 95% 35% / 0.10);
+  --shadow-2xl: 0px 30px 50px -12px hsl(210 95% 35% / 0.20);
 
   /* Automatically computed borders - intensity can be controlled by the user by the --opaque-button-border-intensity setting */
   --sidebar-primary-border: hsl(var(--sidebar-primary));
@@ -414,7 +415,7 @@
     }
   }
 
-  /* 4. Electric Blue Glow */
+  /* 4. Royal Navy Glow */
   @keyframes electric-glow {
     0% {
       box-shadow: 0 0 0 0 hsl(var(--primary) / 0);

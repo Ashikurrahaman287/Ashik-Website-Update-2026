@@ -50,14 +50,14 @@ export default function TechParticles() {
       draw() {
         if (!ctx) return;
         const pulseFactor = Math.sin(this.pulse) * 0.3 + 0.7;
-        ctx.fillStyle = `rgba(0, 212, 255, ${this.opacity * pulseFactor})`;
+        ctx.fillStyle = `rgba(30, 58, 138, ${this.opacity * pulseFactor})`;
         ctx.beginPath();
         ctx.arc(this.x, this.y, this.size * pulseFactor, 0, Math.PI * 2);
         ctx.fill();
 
         // Draw glow
         ctx.shadowBlur = 10;
-        ctx.shadowColor = 'rgba(0, 212, 255, 0.5)';
+        ctx.shadowColor = 'rgba(30, 58, 138, 0.5)';
       }
     }
 

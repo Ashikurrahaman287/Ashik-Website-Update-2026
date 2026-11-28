@@ -87,10 +87,10 @@ export default function HeroSection() {
       data-testid="section-hero"
     >
       {/* Background blobs */}
-      <div className="absolute inset-0 bg-gradient-to-br from-[#0A0F1C] via-[#0d1526] to-[#0A0F1C]" />
+      <div className="absolute inset-0 bg-gradient-to-br from-[#F8FAFC] via-[#FFFFFF] to-[#F8FAFC]" />
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <div className="absolute top-1/4 left-1/4 w-[300px] sm:w-[600px] h-[300px] sm:h-[600px] bg-[#00D4FF]/5 rounded-full blur-[80px] sm:blur-[120px]" />
-        <div className="absolute bottom-1/4 right-1/4 w-[200px] sm:w-[400px] h-[200px] sm:h-[400px] bg-[#6366F1]/5 rounded-full blur-[60px] sm:blur-[100px]" />
+        <div className="absolute top-1/4 left-1/4 w-[300px] sm:w-[600px] h-[300px] sm:h-[600px] bg-[#1E3A8A]/5 rounded-full blur-[80px] sm:blur-[120px]" />
+        <div className="absolute bottom-1/4 right-1/4 w-[200px] sm:w-[400px] h-[200px] sm:h-[400px] bg-[#1E3A8A]/5 rounded-full blur-[60px] sm:blur-[100px]" />
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto w-full">
@@ -102,23 +102,23 @@ export default function HeroSection() {
           transition={{ duration: 0.6, delay: 0.1 }}
         >
           <h1
-            className="text-4xl sm:text-5xl md:text-7xl font-bold text-white tracking-tight leading-tight mb-3 sm:mb-4"
+            className="text-4xl sm:text-5xl md:text-7xl font-bold text-[#0F172A] tracking-tight leading-tight mb-3 sm:mb-4"
             style={{ letterSpacing: '-0.02em', lineHeight: '1.1' }}
             data-testid="text-hero-title"
           >
             Ashikur Rahaman
           </h1>
-          <p className="text-lg sm:text-xl md:text-2xl font-semibold text-[#00D4FF] mb-1.5 sm:mb-2">
+          <p className="text-lg sm:text-xl md:text-2xl font-semibold text-[#1E3A8A] mb-1.5 sm:mb-2">
             System Architect & Business Executive
           </p>
-          <p className="text-sm sm:text-base md:text-lg text-[#94A3B8] font-medium">
+          <p className="text-sm sm:text-base md:text-lg text-[#475569] font-medium">
             Architecture, operations, and product development
           </p>
         </motion.div>
 
         {/* Sub-headline */}
         <motion.p
-          className="text-sm sm:text-base md:text-lg text-[#94A3B8] text-center max-w-2xl sm:max-w-3xl mx-auto mb-8 sm:mb-10 leading-relaxed px-2"
+          className="text-sm sm:text-base md:text-lg text-[#475569] text-center max-w-2xl sm:max-w-3xl mx-auto mb-8 sm:mb-10 leading-relaxed px-2"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
@@ -137,7 +137,7 @@ export default function HeroSection() {
         >
           <Button
             size="lg"
-            className="w-full sm:w-auto bg-[#00D4FF] hover:bg-[#00D4FF]/90 text-[#0A0F1C] font-semibold text-sm sm:text-base px-6 sm:px-8 hover:scale-[1.02] transition-all shadow-lg shadow-[#00D4FF]/20"
+            className="w-full sm:w-auto bg-[#1E3A8A] hover:bg-[#1E3A8A]/90 text-[#F8FAFC] font-semibold text-sm sm:text-base px-6 sm:px-8 hover:scale-[1.02] transition-all shadow-lg shadow-[#1E3A8A]/20"
             onClick={() => scrollToSection('#contact')}
             data-testid="button-contact"
           >
@@ -147,7 +147,7 @@ export default function HeroSection() {
           <Button
             size="lg"
             variant="outline"
-            className="w-full sm:w-auto border-[#1F2937] text-white hover:border-[#00D4FF]/40 hover:bg-[#00D4FF]/5 text-sm sm:text-base px-6 sm:px-8 hover:scale-[1.02] transition-all"
+            className="w-full sm:w-auto border-[#E2E8F0] text-[#0F172A] hover:border-[#1E3A8A]/40 hover:bg-[#1E3A8A]/5 text-sm sm:text-base px-6 sm:px-8 hover:scale-[1.02] transition-all"
             onClick={() => scrollToSection('#ventures')}
             data-testid="button-view-projects"
           >
@@ -165,12 +165,12 @@ export default function HeroSection() {
           {stats.map((stat, index) => (
             <motion.div
               key={index}
-              className="text-center p-3 sm:p-4 md:p-5 rounded-xl sm:rounded-2xl bg-[#111827] border border-[#1F2937] transition-colors group"
-              whileHover={{ borderColor: 'rgba(0,212,255,0.35)', boxShadow: '0 0 18px rgba(0,212,255,0.10)' }}
+              className="text-center p-3 sm:p-4 md:p-5 rounded-xl sm:rounded-2xl bg-[#FFFFFF] border border-[#E2E8F0] transition-colors group"
+              whileHover={{ borderColor: 'rgba(30,58,138,0.35)', boxShadow: '0 0 18px rgba(30,58,138,0.10)' }}
               data-testid={`stat-${stat.label.toLowerCase().replace(/\s+/g, '-')}`}
             >
               <div
-                className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-[#00D4FF] mb-0.5 sm:mb-1 tabular-nums group-hover:text-white transition-colors"
+                className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-[#1E3A8A] mb-0.5 sm:mb-1 tabular-nums group-hover:text-[#0F172A] transition-colors"
                 style={{ letterSpacing: '-0.02em' }}
               >
                 <AnimatedCounter
@@ -180,7 +180,7 @@ export default function HeroSection() {
                   startAfter={COUNTER_BASE_DELAY + stat.stagger}
                 />
               </div>
-              <div className="text-[10px] sm:text-xs text-[#64748B] font-medium leading-tight">
+              <div className="text-[10px] sm:text-xs text-[#475569] font-medium leading-tight">
                 {stat.label}
               </div>
             </motion.div>
@@ -191,7 +191,7 @@ export default function HeroSection() {
       <style>{`
         @keyframes statGlow {
           0%   { text-shadow: none; }
-          40%  { text-shadow: 0 0 16px rgba(0,212,255,0.85); }
+          40%  { text-shadow: 0 0 16px rgba(30,58,138,0.85); }
           100% { text-shadow: none; }
         }
         .stat-glow { animation: statGlow 1s ease-out forwards; }

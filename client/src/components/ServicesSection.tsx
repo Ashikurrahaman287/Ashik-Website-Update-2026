@@ -14,7 +14,7 @@ const services = [
     description:
       'Designing clear, resilient system architectures that connect business goals, technology, and people.',
     tags: ['Systems Thinking', 'Architecture', 'Strategy'],
-    accent: '#00D4FF',
+    accent: '#1E3A8A',
   },
   {
     icon: BarChart3,
@@ -22,7 +22,7 @@ const services = [
     description:
       'Turning strategic priorities into measurable outcomes through leadership, planning, and sound decisions.',
     tags: ['Leadership', 'Business Strategy', 'Growth'],
-    accent: '#6366F1',
+    accent: '#1E3A8A',
   },
   {
     icon: Users,
@@ -30,7 +30,7 @@ const services = [
     description:
       'Building dependable operating rhythms, teams, and processes that support consistent delivery at scale.',
     tags: ['Process Design', 'Team Leadership', 'Execution'],
-    accent: '#22C55E',
+    accent: '#1E3A8A',
   },
   {
     icon: Code2,
@@ -38,7 +38,7 @@ const services = [
     description:
       'Guiding products from opportunity discovery through architecture, development, and continuous improvement.',
     tags: ['Product Strategy', 'Development', 'Delivery'],
-    accent: '#00D4FF',
+    accent: '#1E3A8A',
   },
 ];
 
@@ -57,17 +57,17 @@ export default function ServicesSection() {
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
           transition={{ duration: 0.6 }}
         >
-          <p className="text-[#00D4FF] text-sm font-semibold uppercase tracking-widest mb-3">
+          <p className="text-[#1E3A8A] text-sm font-semibold uppercase tracking-widest mb-3">
             How I Can Help
           </p>
           <h2
-            className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4"
+            className="text-3xl sm:text-4xl md:text-5xl font-bold text-[#0F172A] mb-4"
             style={{ letterSpacing: '-0.02em' }}
           >
             Services & Expertise
           </h2>
-          <div className="w-16 h-0.5 bg-[#00D4FF] mx-auto mb-4" />
-          <p className="text-[#94A3B8] text-base sm:text-lg max-w-2xl mx-auto">
+          <div className="w-16 h-0.5 bg-[#1E3A8A] mx-auto mb-4" />
+          <p className="text-[#475569] text-base sm:text-lg max-w-2xl mx-auto">
             Focused expertise for building strong systems, effective teams, and successful products.
           </p>
         </motion.div>
@@ -84,7 +84,7 @@ export default function ServicesSection() {
                 transition={shouldReduceMotion ? { duration: 0 } : { duration: 0.5, delay: index * 0.08 }}
                 data-testid={`card-service-${service.title.toLowerCase().replace(/\s+/g, '-')}`}
               >
-                <div className="group h-full p-6 sm:p-7 rounded-2xl bg-[#111827] border border-[#1F2937] hover:border-[#00D4FF]/25 transition-all duration-300 flex flex-col">
+                <div className="group h-full p-6 sm:p-7 rounded-2xl bg-[#FFFFFF] border border-[#E2E8F0] hover:border-[#1E3A8A]/25 transition-all duration-300 flex flex-col">
                   {/* Icon */}
                   <div
                     className="w-12 h-12 rounded-xl flex items-center justify-center mb-5 flex-shrink-0 transition-colors duration-300"
@@ -97,10 +97,10 @@ export default function ServicesSection() {
                   </div>
 
                   {/* Content */}
-                  <h3 className="text-base sm:text-lg font-bold text-white mb-3 leading-snug">
+                  <h3 className="text-base sm:text-lg font-bold text-[#0F172A] mb-3 leading-snug">
                     {service.title}
                   </h3>
-                  <p className="text-sm text-[#94A3B8] leading-relaxed mb-5 flex-1">
+                  <p className="text-sm text-[#475569] leading-relaxed mb-5 flex-1">
                     {service.description}
                   </p>
 
@@ -139,7 +139,7 @@ export default function ServicesSection() {
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 16 }}
           transition={{ duration: 0.5, delay: 0.5 }}
         >
-          <p className="text-[#64748B] text-sm mb-4">
+          <p className="text-[#475569] text-sm mb-4">
             Need a clear plan and strong execution for your next challenge?
           </p>
           <a
@@ -148,7 +148,7 @@ export default function ServicesSection() {
               e.preventDefault();
               document.querySelector('#contact')?.scrollIntoView({ behavior: 'smooth' });
             }}
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#00D4FF]/10 border border-[#00D4FF]/20 text-[#00D4FF] text-sm font-semibold hover:bg-[#00D4FF]/15 transition-all"
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#1E3A8A]/10 border border-[#1E3A8A]/20 text-[#1E3A8A] text-sm font-semibold hover:bg-[#1E3A8A]/15 transition-all"
             data-testid="link-services-contact"
           >
             Get in Touch →

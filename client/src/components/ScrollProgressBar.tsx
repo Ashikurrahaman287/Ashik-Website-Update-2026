@@ -24,9 +24,9 @@ export default function ScrollProgressBar() {
       <motion.div
         className="h-full origin-left"
         style={{
-          background: 'linear-gradient(90deg, #00D4FF, #6366F1)',
+          background: 'linear-gradient(90deg, #1E3A8A, #1E3A8A)',
           width: `${progress}%`,
-          boxShadow: '0 0 8px rgba(0,212,255,0.6)',
+          boxShadow: '0 0 8px rgba(30,58,138,0.6)',
         }}
         transition={{ duration: 0 }}
       />

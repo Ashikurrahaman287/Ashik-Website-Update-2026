@@ -34,10 +34,10 @@ export default function ContactSection() {
   const shouldReduceMotion = useReducedMotion();
 
   return (
-    <section id="contact" className="py-24 px-6 bg-[#111827]/50 relative overflow-hidden" data-testid="section-contact" ref={ref}>
+    <section id="contact" className="py-24 px-6 bg-[#FFFFFF]/50 relative overflow-hidden" data-testid="section-contact" ref={ref}>
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
-        <div className="absolute top-0 left-1/4 w-96 h-96 bg-[#00D4FF]/4 rounded-full blur-[120px]" />
-        <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-[#6366F1]/4 rounded-full blur-[100px]" />
+        <div className="absolute top-0 left-1/4 w-96 h-96 bg-[#1E3A8A]/4 rounded-full blur-[120px]" />
+        <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-[#1E3A8A]/4 rounded-full blur-[100px]" />
       </div>
 
       <div className="max-w-7xl mx-auto relative z-10">
@@ -47,12 +47,12 @@ export default function ContactSection() {
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
           transition={{ duration: 0.6 }}
         >
-          <p className="text-[#00D4FF] text-sm font-semibold uppercase tracking-widest mb-3">Get In Touch</p>
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-4" style={{ letterSpacing: '-0.02em' }}>
+          <p className="text-[#1E3A8A] text-sm font-semibold uppercase tracking-widest mb-3">Get In Touch</p>
+          <h2 className="text-4xl md:text-5xl font-bold text-[#0F172A] mb-4" style={{ letterSpacing: '-0.02em' }}>
             Let's Build What Comes Next
           </h2>
-          <div className="w-16 h-0.5 bg-[#00D4FF] mx-auto mb-4" />
-          <p className="text-[#94A3B8] text-lg max-w-2xl mx-auto">
+          <div className="w-16 h-0.5 bg-[#1E3A8A] mx-auto mb-4" />
+          <p className="text-[#475569] text-lg max-w-2xl mx-auto">
             Bring clarity to complex challenges with system architecture, business leadership, operational focus, and thoughtful product development.
           </p>
         </motion.div>
@@ -65,7 +65,7 @@ export default function ContactSection() {
             animate={isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: -30 }}
             transition={{ duration: 0.7, delay: 0.1 }}
           >
-            <h3 className="text-xl font-bold text-white mb-6">Contact Information</h3>
+            <h3 className="text-xl font-bold text-[#0F172A] mb-6">Contact Information</h3>
             {contacts.map((contact) => {
               const Icon = contact.icon;
               return (
@@ -74,15 +74,15 @@ export default function ContactSection() {
                   href={contact.href}
                   target={contact.href.startsWith('http') ? '_blank' : undefined}
                   rel={contact.href.startsWith('http') ? 'noopener noreferrer' : undefined}
-                  className="flex items-center gap-4 p-4 rounded-xl bg-[#0A0F1C] border border-[#1F2937] hover:border-[#00D4FF]/30 transition-all group"
+                  className="flex items-center gap-4 p-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] hover:border-[#1E3A8A]/30 transition-all group"
                   data-testid={contact.testId}
                 >
-                  <div className="w-10 h-10 rounded-lg bg-[#00D4FF]/10 border border-[#00D4FF]/20 flex items-center justify-center flex-shrink-0 group-hover:bg-[#00D4FF]/20 transition-colors">
-                    <Icon className="w-5 h-5 text-[#00D4FF]" />
+                  <div className="w-10 h-10 rounded-lg bg-[#1E3A8A]/10 border border-[#1E3A8A]/20 flex items-center justify-center flex-shrink-0 group-hover:bg-[#1E3A8A]/20 transition-colors">
+                    <Icon className="w-5 h-5 text-[#1E3A8A]" />
                   </div>
                   <div>
-                    <p className="text-xs text-[#64748B] font-medium uppercase tracking-wider">{contact.label}</p>
-                    <p className="text-white font-semibold text-sm">{contact.value}</p>
+                    <p className="text-xs text-[#475569] font-medium uppercase tracking-wider">{contact.label}</p>
+                    <p className="text-[#0F172A] font-semibold text-sm">{contact.value}</p>
                   </div>
                 </a>
               );
@@ -90,7 +90,7 @@ export default function ContactSection() {
 
             {/* Social links */}
             <div className="pt-4">
-              <p className="text-xs text-[#64748B] font-medium uppercase tracking-wider mb-3">Social</p>
+              <p className="text-xs text-[#475569] font-medium uppercase tracking-wider mb-3">Social</p>
               <div className="flex gap-3">
                 {[
                   { icon: SiX, href: 'https://x.com/Ashikur_Rhm', label: 'X' },
@@ -101,10 +101,10 @@ export default function ContactSection() {
                     href={s.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-10 h-10 rounded-lg bg-[#0A0F1C] border border-[#1F2937] flex items-center justify-center hover:border-[#00D4FF]/30 hover:bg-[#00D4FF]/5 transition-all"
+                    className="w-10 h-10 rounded-lg bg-[#F8FAFC] border border-[#E2E8F0] flex items-center justify-center hover:border-[#1E3A8A]/30 hover:bg-[#1E3A8A]/5 transition-all"
                     aria-label={s.label}
                   >
-                    <s.icon className="w-4 h-4 text-[#94A3B8]" />
+                    <s.icon className="w-4 h-4 text-[#475569]" />
                   </a>
                 ))}
               </div>
@@ -117,11 +117,11 @@ export default function ContactSection() {
             animate={isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: 30 }}
             transition={{ duration: 0.7, delay: 0.2 }}
           >
-            <div className="p-8 rounded-2xl bg-[#0A0F1C] border border-[#1F2937] h-full flex flex-col justify-between">
+            <div className="p-8 rounded-2xl bg-[#F8FAFC] border border-[#E2E8F0] h-full flex flex-col justify-between">
               <div>
-                <p className="text-xs text-[#00D4FF] font-semibold uppercase tracking-widest mb-3">How I Add Value</p>
-                <h3 className="text-2xl font-bold text-white mb-4">Strategy through execution.</h3>
-                <p className="text-[#94A3B8] leading-relaxed mb-6">
+                <p className="text-xs text-[#1E3A8A] font-semibold uppercase tracking-widest mb-3">How I Add Value</p>
+                <h3 className="text-2xl font-bold text-[#0F172A] mb-4">Strategy through execution.</h3>
+                <p className="text-[#475569] leading-relaxed mb-6">
                   Aligning people, processes, and technology to turn ambitious ideas into sustainable outcomes.
                 </p>
                 <ul className="space-y-2 mb-8">
@@ -131,15 +131,15 @@ export default function ContactSection() {
                     'Operational Excellence',
                     'Product Development',
                   ].map((item) => (
-                    <li key={item} className="flex items-center gap-2 text-sm text-[#94A3B8]">
-                      <span className="w-1.5 h-1.5 rounded-full bg-[#00D4FF] flex-shrink-0" />
+                    <li key={item} className="flex items-center gap-2 text-sm text-[#475569]">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#1E3A8A] flex-shrink-0" />
                       {item}
                     </li>
                   ))}
                 </ul>
               </div>
               <Button
-                className="w-full bg-[#00D4FF] hover:bg-[#00D4FF]/90 text-[#0A0F1C] font-semibold"
+                className="w-full bg-[#1E3A8A] hover:bg-[#1E3A8A]/90 text-[#F8FAFC] font-semibold"
                 asChild
               >
                 <a href="mailto:Ashik@SpudBlocks.com" data-testid="button-send-email">

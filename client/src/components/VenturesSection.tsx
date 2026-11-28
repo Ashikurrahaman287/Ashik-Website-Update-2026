@@ -20,7 +20,7 @@ const ventures = [
     period: '2022 – Present',
     tag: 'Board',
     description:
-      'A diversified technology venture spanning multiple sectors, backed by a $115.1M investment via Zhou Group.',
+      'A diversified technology venture spanning multiple sectors, backed by a $10M investment via Zhou Group.',
     logo: agtLogo,
     accent: '#1E3A8A',
   },

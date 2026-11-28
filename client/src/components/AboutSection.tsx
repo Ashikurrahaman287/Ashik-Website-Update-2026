@@ -4,7 +4,7 @@ import { Building2, Coins, Code2, Users } from 'lucide-react';
 
 const highlights = [
   { icon: Building2, label: 'Expertise', value: 'System Architect', color: 'text-[#1E3A8A]' },
-  { icon: Coins, label: 'Board Member', value: 'AGT Venture', color: 'text-[#1E3A8A]' },
+  { icon: Coins, label: 'CEO', value: 'Spudblocks', color: 'text-[#1E3A8A]' },
   { icon: Code2, label: 'Full-Stack', value: 'Blockchain Engineer', color: 'text-[#1E3A8A]' },
   { icon: Users, label: 'Leadership', value: 'Business Executive', color: 'text-[#1E3A8A]' },
 ];

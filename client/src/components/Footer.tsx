@@ -14,7 +14,7 @@ const socialLinks = [
   { icon: SiX, href: 'https://x.com/Ashikur_Rhm', label: 'X (Twitter)' },
   { icon: SiGithub, href: 'https://github.com/Ashikurrahaman287', label: 'GitHub' },
   { icon: Linkedin, href: 'https://linkedin.com/in/ashik-the-knight', label: 'LinkedIn' },
-  { icon: SiFacebook, href: 'https://www.facebook.com/Ashik.Spudblocks', label: 'Facebook' },
+  { icon: SiFacebook, href: 'https://www.facebook.com/Spudblocks', label: 'Facebook' },
   { icon: SiSubstack, href: 'https://ashblog.substack.com/', label: 'Substack' },
 ];
 
@@ -25,9 +25,9 @@ export default function Footer() {
   };
 
   return (
-    <footer className="pt-14 pb-8 px-6 border-t border-[#E2E8F0] bg-[#F8FAFC]" data-testid="footer-main">
-      <div className="max-w-7xl mx-auto">
-        <div className="grid gap-10 md:grid-cols-[1.4fr_0.8fr_0.8fr] mb-12">
+    <footer className="pt-12 sm:pt-14 pb-8 px-4 sm:px-6 border-t border-[#E2E8F0] bg-[#F8FAFC]" data-testid="footer-main">
+      <div className="max-w-6xl mx-auto">
+        <div className="grid gap-8 sm:gap-10 md:grid-cols-[1.4fr_0.8fr_0.8fr] mb-10 sm:mb-12">
           {/* Brand */}
           <div className="max-w-md">
             <p className="text-xl font-bold text-[#0F172A] mb-3">

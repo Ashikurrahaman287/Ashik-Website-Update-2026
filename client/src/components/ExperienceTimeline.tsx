@@ -10,7 +10,7 @@ const experiences = [
     tag: 'Current',
     color: '#1E3A8A',
     achievements: [
-      'Leading business direction and delivery of blockchain and cryptocurrency solutions.',
+      'Leads business direction and delivery of blockchain and cryptocurrency solutions.',
     ],
   },
   {
@@ -80,7 +80,7 @@ function TimelineItem({ exp, index }: { exp: typeof experiences[0]; index: numbe
   return (
     <motion.div
       ref={ref}
-      className="relative pl-8 pb-12 last:pb-0"
+      className="relative pl-7 sm:pl-8 pb-8 sm:pb-10 last:pb-0"
       initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, x: -20 }}
       animate={isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: -20 }}
       transition={{ duration: 0.5, delay: index * 0.08 }}
@@ -96,7 +96,7 @@ function TimelineItem({ exp, index }: { exp: typeof experiences[0]; index: numbe
         <div className="absolute left-[5px] top-5 bottom-0 w-px bg-[#E2E8F0]" />
       )}
 
-      <div className="p-6 rounded-2xl bg-[#FFFFFF] border border-[#E2E8F0] hover:border-[#1E3A8A]/20 transition-all group">
+      <div className="p-5 sm:p-6 rounded-xl bg-[#FFFFFF] border border-[#E2E8F0] shadow-sm hover:border-[#1E3A8A]/25 hover:shadow-md transition-all group">
         <div className="flex flex-wrap items-start justify-between gap-3 mb-4">
           <div>
             <h3 className="text-lg font-bold text-[#0F172A] mb-0.5">{exp.company}</h3>
@@ -131,17 +131,17 @@ export default function ExperienceTimeline() {
   const shouldReduceMotion = useReducedMotion();
 
   return (
-    <section id="experience" className="py-24 px-6" data-testid="section-experience">
+    <section id="experience" className="py-14 sm:py-20 lg:py-24 px-4 sm:px-6" data-testid="section-experience">
       <div className="max-w-4xl mx-auto">
         <motion.div
-          className="text-center mb-16"
+          className="text-center mb-10 sm:mb-12"
           ref={ref}
           initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
           transition={{ duration: 0.6 }}
         >
           <p className="text-[#1E3A8A] text-sm font-semibold uppercase tracking-widest mb-3">Career</p>
-          <h2 className="text-4xl md:text-5xl font-bold text-[#0F172A] mb-4" style={{ letterSpacing: '-0.02em' }}>
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#0F172A] mb-4" style={{ letterSpacing: '-0.02em' }}>
             Track Record
           </h2>
           <div className="w-16 h-0.5 bg-[#1E3A8A] mx-auto mb-4" />

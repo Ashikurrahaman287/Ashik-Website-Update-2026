@@ -3,8 +3,8 @@ import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
 import { motion, useReducedMotion } from 'framer-motion';
 
-// Loader = 2800ms, hero fade-in = 500ms, buffer = 300ms → total 3600ms before first counter starts
-const COUNTER_BASE_DELAY = 3600;
+// Loader = 1400ms, hero fade-in = 500ms, buffer = 100ms → total 2000ms before counters start
+const COUNTER_BASE_DELAY = 2000;
 
 function easeInOutQuad(t: number) {
   return t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
@@ -83,7 +83,7 @@ export default function HeroSection() {
   return (
     <section
       id="hero"
-      className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden pt-20 px-4 sm:px-6"
+      className="relative min-h-[90svh] flex flex-col items-center justify-center overflow-hidden pt-24 pb-16 px-4 sm:px-6"
       data-testid="section-hero"
     >
       {/* Background blobs */}
@@ -96,7 +96,7 @@ export default function HeroSection() {
       <div className="relative z-10 max-w-7xl mx-auto w-full">
         {/* Name & title */}
         <motion.div
-          className="text-center mb-4 sm:mb-6"
+          className="text-center mb-6 sm:mb-8"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1 }}
@@ -118,19 +118,19 @@ export default function HeroSection() {
 
         {/* Sub-headline */}
         <motion.p
-          className="text-sm sm:text-base md:text-lg text-[#475569] text-center max-w-2xl sm:max-w-3xl mx-auto mb-8 sm:mb-10 leading-relaxed px-2"
+          className="text-sm sm:text-base md:text-lg text-[#475569] text-center max-w-2xl mx-auto mb-8 sm:mb-10 leading-relaxed px-2"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
           data-testid="text-hero-subtitle"
         >
-          Designing robust systems and leading business execution across technology and blockchain.
+          Designing reliable systems and leading business execution across technology and blockchain.
           Bringing strategic thinking, operational leadership, and product delivery together.
         </motion.p>
 
         {/* CTAs */}
         <motion.div
-          className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center mb-12 sm:mb-16 md:mb-20"
+          className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center mb-10 sm:mb-12"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.3 }}
@@ -157,7 +157,7 @@ export default function HeroSection() {
 
         {/* Power Stats */}
         <motion.div
-          className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 sm:gap-3 md:gap-4"
+          className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4 max-w-6xl mx-auto"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.4 }}
@@ -165,7 +165,7 @@ export default function HeroSection() {
           {stats.map((stat, index) => (
             <motion.div
               key={index}
-              className="text-center p-3 sm:p-4 md:p-5 rounded-xl sm:rounded-2xl bg-[#FFFFFF] border border-[#E2E8F0] transition-colors group"
+              className="text-center min-h-24 p-4 sm:p-5 rounded-xl bg-[#FFFFFF] border border-[#E2E8F0] shadow-sm transition-colors group last:col-span-2 last:w-1/2 last:justify-self-center sm:last:col-span-1 sm:last:w-full"
               whileHover={{ borderColor: 'rgba(30,58,138,0.35)', boxShadow: '0 0 18px rgba(30,58,138,0.10)' }}
               data-testid={`stat-${stat.label.toLowerCase().replace(/\s+/g, '-')}`}
             >

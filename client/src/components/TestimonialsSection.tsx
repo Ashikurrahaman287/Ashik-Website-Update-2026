@@ -42,19 +42,19 @@ const testimonials = [
 
 export default function TestimonialsSection() {
   return (
-    <section id="testimonials" className="py-24 px-6" data-testid="section-testimonials">
-      <div className="max-w-7xl mx-auto">
-        <h2 className="text-4xl md:text-5xl font-bold text-center mb-6 bg-gradient-to-r from-foreground to-primary bg-clip-text text-transparent">
+    <section id="testimonials" className="py-14 sm:py-20 lg:py-24 px-4 sm:px-6" data-testid="section-testimonials">
+      <div className="max-w-6xl mx-auto">
+        <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-center text-[#0F172A] mb-4">
           Testimonials
         </h2>
         
-        <div className="h-1 w-24 bg-gradient-to-r from-primary to-chart-2 mx-auto mb-16 rounded-full" />
+        <div className="h-0.5 w-16 bg-[#1E3A8A] mx-auto mb-10 sm:mb-12 rounded-full" />
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 lg:gap-6">
           {testimonials.map((testimonial, index) => (
             <Card
               key={index}
-              className="p-6 bg-card/50 backdrop-blur-sm border-card-border hover-elevate group relative overflow-hidden"
+              className="p-5 sm:p-6 bg-white border-[#E2E8F0] shadow-sm hover:shadow-md group relative overflow-hidden transition-shadow"
               data-testid={`card-testimonial-${testimonial.name.toLowerCase().replace(/\s+/g, '-')}`}
             >
               <div className="absolute top-4 right-4 opacity-10 group-hover:opacity-20 transition-opacity">
@@ -64,13 +64,13 @@ export default function TestimonialsSection() {
               <div className="relative">
                 <Quote className="w-8 h-8 text-primary mb-4" />
                 
-                <p className="text-muted-foreground italic mb-6 leading-relaxed">
+                <p className="text-[#475569] italic mb-6 leading-relaxed">
                   "{testimonial.quote}"
                 </p>
 
-                <div className="border-t border-border pt-4">
-                  <p className="font-bold text-foreground text-lg">{testimonial.name}</p>
-                  <p className="text-sm text-primary font-medium mt-1">{testimonial.title}</p>
+                <div className="border-t border-[#E2E8F0] pt-4">
+                  <p className="font-bold text-[#0F172A] text-lg">{testimonial.name}</p>
+                  <p className="text-sm text-[#1E3A8A] font-medium mt-1">{testimonial.title}</p>
                 </div>
               </div>
             </Card>

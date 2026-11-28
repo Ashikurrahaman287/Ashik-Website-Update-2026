@@ -57,7 +57,7 @@ export default function TechParticles() {
 
         // Draw glow
         ctx.shadowBlur = 10;
-        ctx.shadowColor = 'rgba(30, 58, 138, 0.5)';
+        ctx.shadowColor = 'rgba(30, 58, 138, 0.2)';
       }
     }
 
@@ -97,7 +97,7 @@ export default function TechParticles() {
     <canvas
       ref={canvasRef}
       className="fixed inset-0 pointer-events-none z-0"
-      style={{ opacity: 0.4 }}
+      style={{ opacity: 0.1 }}
     />
   );
 }

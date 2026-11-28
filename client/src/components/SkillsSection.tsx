@@ -78,15 +78,15 @@ export default function SkillsSection() {
   const shouldReduceMotion = useReducedMotion();
 
   return (
-    <section id="skills" className="py-24 px-6 bg-accent/20" data-testid="section-skills" ref={ref}>
-      <div className="max-w-7xl mx-auto">
-        <h2 className="text-4xl md:text-5xl font-bold text-center mb-6 bg-gradient-to-r from-foreground to-primary bg-clip-text text-transparent">
+    <section id="skills" className="py-14 sm:py-20 lg:py-24 px-4 sm:px-6 bg-[#F8FAFC]" data-testid="section-skills" ref={ref}>
+      <div className="max-w-6xl mx-auto">
+        <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-center text-[#0F172A] mb-4">
           Core Competencies
         </h2>
         
-        <div className="h-1 w-24 bg-gradient-to-r from-primary to-chart-2 mx-auto mb-16 rounded-full" />
+        <div className="h-0.5 w-16 bg-[#1E3A8A] mx-auto mb-10 sm:mb-12 rounded-full" />
 
-        <div className="grid md:grid-cols-2 gap-8">
+        <div className="grid md:grid-cols-2 gap-4 sm:gap-6">
           {skillCategories.map((category, index) => {
             const Icon = category.icon;
             return (
@@ -98,25 +98,25 @@ export default function SkillsSection() {
                 whileHover={shouldReduceMotion ? {} : { y: -8, scale: 1.02, transition: { duration: 0.2 } }}
               >
                 <Card
-                  className="p-8 bg-card/50 backdrop-blur-sm border-card-border group h-full"
+                  className="p-5 sm:p-6 lg:p-7 bg-white border-[#E2E8F0] shadow-sm group h-full"
                   data-testid={`card-skill-${category.title.toLowerCase().replace(/\s+/g, '-')}`}
                 >
                   <div className="flex items-center gap-3 mb-6">
                     <div className="p-3 rounded-lg bg-primary/10 border border-primary/20 group-hover:bg-primary/20 transition-colors">
                       <Icon className="w-6 h-6 text-primary" />
                     </div>
-                    <h3 className="text-2xl font-bold text-foreground group-hover:[text-shadow:0_0_8px_hsl(var(--primary)/0.5)] transition-all">
+                    <h3 className="text-lg sm:text-xl font-bold text-[#0F172A] transition-all">
                       {category.title}
                     </h3>
                   </div>
                   
-                  <div className="flex flex-wrap gap-3">
+                  <div className="flex flex-wrap gap-2">
                     {category.skills.map((skill, skillIndex) => {
                       const SkillIcon = skill.icon;
                       return (
                         <div
                           key={skillIndex}
-                          className="flex items-center gap-2 px-4 py-2 rounded-lg bg-secondary/50 border border-border hover-elevate"
+                          className="flex items-center gap-2 px-3 py-2 rounded-lg bg-[#F8FAFC] border border-[#E2E8F0] text-[#0F172A]"
                           data-testid={`badge-skill-${skill.name.toLowerCase().replace(/\s+/g, '-')}`}
                         >
                           {SkillIcon && <SkillIcon className="w-5 h-5 text-primary" />}

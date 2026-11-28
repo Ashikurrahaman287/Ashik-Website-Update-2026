@@ -7,49 +7,49 @@ const contractProjects = [
     name: 'Copx AI',
     role: 'Web Developer & Data Analyst',
     description:
-      'COPX.AI is an AI-powered trading platform designed for cryptocurrency markets, utilizing machine learning and predictive analytics to help traders optimize entry/exit points and anticipate market shifts. It functions as a DAO (Decentralized Autonomous Organization) for community-driven governance and offers real-time data analytics from centralized exchanges via APIs.',
+      'AI-powered crypto trading platform combining predictive analytics, real-time exchange data, and DAO governance.',
   },
   {
     name: 'MEXC Exchange',
     role: 'Price Bot Developer',
     description:
-      'MEXC is a global cryptocurrency exchange established in 2018, known for its extensive selection of tokens, 0% maker fees, and high-performance trading engine. Serving over 30 million users across 170+ countries, it specializes in spot and futures trading. MEXC is often recognized for listing new and obscure projects.',
+      'Global cryptocurrency exchange for spot and futures trading, known for broad token selection and early project listings.',
   },
   {
     name: 'Goose Finance',
     role: 'Web Developer',
     description:
-      'Goose Finance is a decentralized finance (DeFi) application operating on the Binance Smart Chain (BSC) that aims to create a sustainable, high-yield environment using a perpetual deflationary token, the Golden Egg ($EGG). It functions similarly to PancakeSwap, focusing on high-APR yield farming.',
+      'Binance Smart Chain DeFi application focused on yield farming and its Golden Egg token.',
   },
   {
     name: 'ERA7',
     role: 'Project Manager',
     description:
-      'Era7: Game of Truth is a Binance Smart Chain-based, anime-style Play-to-Earn (P2E) Trading Card Game (TCG) that blends NFT collecting with automated combat (auto-battler). Players build decks to fight in PVP/PVE, earning $ERA tokens and Game of Truth (GOT) tokens, which are used for governance and in-game economy.',
+      'Anime-style blockchain trading card game combining NFT collection, PvP/PvE battles, and play-to-earn rewards.',
   },
   {
     name: 'Kesef Finance',
     role: 'Web Developer',
     description:
-      'Kesef Finance (KSF) is a cross-chain DeFi project on the Ethereum platform launched in 2021, operating as a yield farming ecosystem where users can stake tokens and provide liquidity. It offers cryptocurrency trading, staking, and payment functionalities.',
+      'Ethereum-based cross-chain DeFi ecosystem for yield farming, staking, liquidity, trading, and payments.',
   },
   {
     name: 'Joker Manor',
     role: 'dAPP Developer',
     description:
-      'JokerManor is a GameFi Aggregator and Launchpad with value-added DeFi features that allows players to earn rewards and assets (NFTs) by playing their favorite games in the metaverse, as well as increase revenue via liquidity mining and yield farming.',
+      'GameFi aggregator and launchpad combining NFT rewards with liquidity mining and yield farming.',
   },
   {
     name: 'Coinverse',
     role: 'Web Developer',
     description:
-      'Coinverse is a specialized platform designed for Web3 creators and communities, focusing on turning followers into clients through a Social CRM, often associated with the 5ire chain ecosystem. It aims to support sustainable Web3 growth and reduce market fragmentation.',
+      'Web3 creator platform with Social CRM tools to help communities turn followers into clients.',
   },
   {
     name: 'PlutusFi',
     role: 'Operation Manager & dApp Developer',
     description:
-      'PlutusFi.io is a SocialFi SaaS automated trading platform designed to empower cryptocurrency communities with trading bots and social features. It aims to help users maximize profits through automated trading of over 300 crypto assets and features market sentiment analysis.',
+      'SocialFi trading platform offering trading bots, social tools, and market sentiment analysis for crypto communities.',
   },
 ];
 
@@ -66,13 +66,13 @@ function ProjectCard({ project, index }: { project: typeof contractProjects[0]; 
       transition={shouldReduceMotion ? { duration: 0 } : { duration: 0.5, delay: index * 0.1 }}
     >
       <Card
-        className="p-8 bg-card/50 backdrop-blur-sm border-card-border hover-elevate group overflow-hidden relative h-full"
+        className="p-5 sm:p-6 bg-white border-[#E2E8F0] shadow-sm hover:shadow-md group overflow-hidden relative h-full transition-shadow"
         data-testid={`card-project-${project.name.toLowerCase().replace(/\s+/g, '-')}`}
       >
         <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-primary to-chart-2 opacity-10 rounded-full blur-3xl" />
 
         <div className="relative">
-          <h3 className="text-2xl font-bold text-foreground mb-2">{project.name}</h3>
+          <h3 className="text-lg sm:text-xl font-bold text-[#0F172A] mb-2">{project.name}</h3>
 
           <div className="mb-6">
             <span className="text-sm font-semibold text-primary bg-primary/10 px-3 py-1 rounded-full inline-block">
@@ -80,7 +80,7 @@ function ProjectCard({ project, index }: { project: typeof contractProjects[0]; 
             </span>
           </div>
 
-          <p className="text-muted-foreground leading-relaxed text-sm">{project.description}</p>
+          <p className="text-[#475569] leading-relaxed text-sm">{project.description}</p>
         </div>
 
         <div className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-primary to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
@@ -94,20 +94,16 @@ export default function ContractProjectsSection() {
   const isInView = useInView(sectionRef, { once: true, margin: '-100px' });
   const shouldReduceMotion = useReducedMotion();
 
-  const firstRow = contractProjects.slice(0, 3);
-  const secondRow = contractProjects.slice(3, 6);
-  const thirdRow = contractProjects.slice(6, 8);
-
   return (
     <section
       id="contract-projects"
-      className="py-24 px-6 bg-accent/20"
+      className="py-14 sm:py-20 lg:py-24 px-4 sm:px-6 bg-white"
       data-testid="section-contract-projects"
       ref={sectionRef}
     >
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-6xl mx-auto">
         <motion.h2
-          className="text-4xl md:text-5xl font-bold text-center mb-6 bg-gradient-to-r from-foreground to-primary bg-clip-text text-transparent"
+          className="text-3xl sm:text-4xl lg:text-5xl font-bold text-center text-[#0F172A] mb-4"
           initial={shouldReduceMotion ? { opacity: 1, y: 0 } : { opacity: 0, y: -20 }}
           animate={shouldReduceMotion ? { opacity: 1, y: 0 } : (isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: -20 })}
           transition={shouldReduceMotion ? { duration: 0 } : { duration: 0.6 }}
@@ -116,30 +112,15 @@ export default function ContractProjectsSection() {
         </motion.h2>
 
         <motion.div
-          className="h-1 w-24 bg-gradient-to-r from-primary to-chart-2 mx-auto mb-16 rounded-full"
+          className="h-0.5 w-16 bg-[#1E3A8A] mx-auto mb-10 sm:mb-12 rounded-full"
           initial={shouldReduceMotion ? { scaleX: 1 } : { scaleX: 0 }}
           animate={shouldReduceMotion ? { scaleX: 1 } : (isInView ? { scaleX: 1 } : { scaleX: 0 })}
           transition={shouldReduceMotion ? { duration: 0 } : { duration: 0.8, delay: 0.2 }}
         />
 
-        {/* First Row - 3 Projects */}
-        <div className="grid md:grid-cols-3 gap-8 mb-8">
-          {firstRow.map((project, index) => (
-            <ProjectCard key={index} project={project} index={index} />
-          ))}
-        </div>
-
-        {/* Second Row - 3 Projects */}
-        <div className="grid md:grid-cols-3 gap-8 mb-8">
-          {secondRow.map((project, index) => (
-            <ProjectCard key={index + 3} project={project} index={index + 3} />
-          ))}
-        </div>
-
-        {/* Third Row - 2 Projects */}
-        <div className="grid md:grid-cols-2 gap-8 max-w-2xl mx-auto">
-          {thirdRow.map((project, index) => (
-            <ProjectCard key={index + 6} project={project} index={index + 6} />
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 lg:gap-6">
+          {contractProjects.map((project, index) => (
+            <ProjectCard key={project.name} project={project} index={index} />
           ))}
         </div>
       </div>

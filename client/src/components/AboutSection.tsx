@@ -15,16 +15,16 @@ export default function AboutSection() {
   const shouldReduceMotion = useReducedMotion();
 
   return (
-    <section id="about" className="py-24 px-6 bg-[#FFFFFF]/50" data-testid="section-about" ref={ref}>
-      <div className="max-w-7xl mx-auto">
+    <section id="about" className="py-14 sm:py-20 lg:py-24 px-4 sm:px-6 bg-white" data-testid="section-about" ref={ref}>
+      <div className="max-w-6xl mx-auto">
         <motion.div
-          className="text-center mb-16"
+          className="text-center mb-10 sm:mb-12"
           initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
           transition={{ duration: 0.6 }}
         >
           <p className="text-[#1E3A8A] text-sm font-semibold uppercase tracking-widest mb-3">About</p>
-          <h2 className="text-4xl md:text-5xl font-bold text-[#0F172A] mb-4" style={{ letterSpacing: '-0.02em' }}>
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#0F172A] mb-4" style={{ letterSpacing: '-0.02em' }}>
             System Architect & Business Executive
           </h2>
           <div className="w-16 h-0.5 bg-[#1E3A8A] mx-auto" />
@@ -32,7 +32,7 @@ export default function AboutSection() {
 
         <div className="max-w-4xl mx-auto">
           <motion.div
-            className="grid sm:grid-cols-2 gap-4 text-center"
+            className="grid sm:grid-cols-2 gap-4 sm:gap-5 text-center"
             initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, y: 20 }}
             animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
             transition={{ duration: 0.7, delay: 0.1 }}
@@ -42,7 +42,7 @@ export default function AboutSection() {
               return (
                 <div
                   key={i}
-                  className="p-6 rounded-2xl bg-[#F8FAFC] border border-[#E2E8F0] hover:border-[#1E3A8A]/30 transition-all group flex flex-col items-center"
+                  className="p-5 sm:p-6 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] shadow-sm hover:border-[#1E3A8A]/30 hover:shadow-md transition-all group flex flex-col items-center"
                   data-testid={`card-about-${item.label.toLowerCase().replace(/\s+/g, '-')}`}
                 >
                   <div className={`mb-3 ${item.color}`}>
@@ -54,10 +54,10 @@ export default function AboutSection() {
               );
             })}
 
-            <div className="sm:col-span-2 p-6 rounded-2xl bg-gradient-to-r from-[#1E3A8A]/10 to-[#1E3A8A]/10 border border-[#1E3A8A]/20 text-center">
+            <div className="sm:col-span-2 p-5 sm:p-6 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-center">
               <p className="text-[#475569] text-xs font-medium uppercase tracking-wider mb-2">Contact</p>
               <a
-                href="mailto:Ashik@SpudBlocks.com"
+                href="mailto:ceo@spudblocks.com"
                 className="text-[#1E3A8A] font-semibold text-lg hover:underline"
                 data-testid="link-about-email"
               >

@@ -25,10 +25,10 @@
 ## Layout System
 
 ### Spacing Framework
-- **Section Padding:** py-20 to py-32 for desktop, py-12 for mobile
+- **Section Padding:** py-20 to py-24 for desktop, py-12 to py-14 for mobile
 - **Container Max-Width:** max-w-7xl with px-6 to px-8
-- **Element Spacing:** Consistent use of gap-8, gap-12, and gap-16 for grids
-- **Component Padding:** p-6 to p-8 for cards and containers
+- **Element Spacing:** Consistent use of gap-4 to gap-6 for card grids and gap-8 to gap-12 for larger groupings
+- **Component Padding:** p-5 to p-7 for cards and containers
 
 ### Navigation
 - Sticky navigation bar with smooth scroll anchors

@@ -66,11 +66,11 @@ export default function ServicesSection() {
   const shouldReduceMotion = useReducedMotion();
 
   return (
-    <section id="services" className="py-16 sm:py-24 px-4 sm:px-6" data-testid="section-services" ref={ref}>
-      <div className="max-w-7xl mx-auto">
+    <section id="services" className="py-14 sm:py-20 lg:py-24 px-4 sm:px-6" data-testid="section-services" ref={ref}>
+      <div className="max-w-6xl mx-auto">
         {/* Header */}
         <motion.div
-          className="text-center mb-12 sm:mb-16"
+          className="text-center mb-10 sm:mb-12"
           initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
           transition={{ duration: 0.6 }}
@@ -79,7 +79,7 @@ export default function ServicesSection() {
             How I Can Help
           </p>
           <h2
-            className="text-3xl sm:text-4xl md:text-5xl font-bold text-[#0F172A] mb-4"
+            className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#0F172A] mb-4"
             style={{ letterSpacing: '-0.02em' }}
           >
             Services & Expertise
@@ -91,7 +91,7 @@ export default function ServicesSection() {
         </motion.div>
 
         {/* Cards */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 lg:gap-6">
           {services.map((service, index) => {
             const Icon = service.icon;
             return (
@@ -102,7 +102,7 @@ export default function ServicesSection() {
                 transition={shouldReduceMotion ? { duration: 0 } : { duration: 0.5, delay: index * 0.08 }}
                 data-testid={`card-service-${service.title.toLowerCase().replace(/\s+/g, '-')}`}
               >
-                <div className="group h-full p-6 sm:p-7 rounded-2xl bg-[#FFFFFF] border border-[#E2E8F0] hover:border-[#1E3A8A]/25 transition-all duration-300 flex flex-col">
+                <div className="group h-full p-5 sm:p-6 rounded-xl bg-[#FFFFFF] border border-[#E2E8F0] shadow-sm hover:border-[#1E3A8A]/25 hover:shadow-md transition-all duration-300 flex flex-col">
                   {/* Icon */}
                   <div
                     className="w-12 h-12 rounded-xl flex items-center justify-center mb-5 flex-shrink-0 transition-colors duration-300"
@@ -152,7 +152,7 @@ export default function ServicesSection() {
 
         {/* CTA row */}
         <motion.div
-          className="mt-12 text-center"
+          className="mt-10 sm:mt-12 text-center"
           initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, y: 16 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 16 }}
           transition={{ duration: 0.5, delay: 0.5 }}

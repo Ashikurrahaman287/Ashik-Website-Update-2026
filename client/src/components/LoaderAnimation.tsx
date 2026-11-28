@@ -149,16 +149,16 @@ export default function LoaderAnimation({ onComplete }: LoaderAnimationProps) {
   const [exiting, setExiting] = useState(false);
 
   useEffect(() => {
-    // Start exit after 2.2s
+    // Keep the intro brief so visitors reach the portfolio quickly.
     const exitTimer = setTimeout(() => {
       setExiting(true);
-    }, 2200);
+    }, 900);
 
-    // Fully remove after 2.2s + 600ms fade
+    // Fully remove after the 900ms intro and 500ms fade.
     const doneTimer = setTimeout(() => {
       setVisible(false);
       onComplete();
-    }, 2800);
+    }, 1400);
 
     return () => {
       clearTimeout(exitTimer);
@@ -234,7 +234,7 @@ export default function LoaderAnimation({ onComplete }: LoaderAnimationProps) {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.65, duration: 0.5 }}
             >
-              Web3 Founder & Blockchain Executive
+              System Architect & Business Executive
             </motion.p>
 
             {/* Loading bar */}

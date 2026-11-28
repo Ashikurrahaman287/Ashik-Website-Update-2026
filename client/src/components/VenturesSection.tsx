@@ -10,7 +10,7 @@ const ventures = [
     period: '2018 – Present',
     tag: 'Active',
     description:
-      'SpudBlocks is a dynamic team of tech enthusiasts and seasoned professionals specializing in the blockchain and cryptocurrency sectors. Our mission is to facilitate the advancement of businesses, irrespective of their scale, by leveraging the potential of the Web3 landscape. By harnessing pioneering strategies and state-of-the-art technology, we are committed to delivering unparalleled solutions that empower our clients to surpass their objectives and foster continuous development.',
+      'Leads a team delivering blockchain and cryptocurrency solutions, helping businesses plan and build for Web3.',
     logo: spudBlocksLogo,
     accent: '#1E3A8A',
   },
@@ -20,7 +20,7 @@ const ventures = [
     period: '2022 – Present',
     tag: 'Board',
     description:
-      'Ash Group of Technology (AGT) is a forward-thinking and diversified joint venture, uniting a wide range of technology-driven businesses under one visionary umbrella. AGT is committed to innovation, collaboration, and excellence across multiple sectors of the tech industry, driving impactful solutions and shaping the future through cutting-edge advancements. Backed by $115.1M investment via Zhou Group.',
+      'A diversified technology venture spanning multiple sectors, backed by a $115.1M investment via Zhou Group.',
     logo: agtLogo,
     accent: '#1E3A8A',
   },
@@ -45,7 +45,7 @@ function VentureCard({ venture, index }: { venture: typeof ventures[0]; index: n
       data-testid={`card-venture-${venture.name.toLowerCase().replace(/\s+/g, '-')}`}
     >
       <div
-        className="p-6 sm:p-8 rounded-2xl bg-[#FFFFFF] border border-[#E2E8F0] hover:border-[#1E3A8A]/20 transition-all group h-full"
+        className="p-5 sm:p-7 rounded-xl bg-[#FFFFFF] border border-[#E2E8F0] shadow-sm hover:border-[#1E3A8A]/25 hover:shadow-md transition-all group h-full"
         style={{ '--venture-accent': venture.accent } as React.CSSProperties}
       >
         <div className="flex items-start gap-4 mb-4">
@@ -85,10 +85,10 @@ export default function VenturesSection() {
   const shouldReduceMotion = useReducedMotion();
 
   return (
-    <section id="ventures" className="py-16 sm:py-24 px-4 sm:px-6 bg-[#FFFFFF]/50" data-testid="section-ventures" ref={sectionRef}>
-      <div className="max-w-7xl mx-auto">
+    <section id="ventures" className="py-14 sm:py-20 lg:py-24 px-4 sm:px-6 bg-[#F8FAFC]" data-testid="section-ventures" ref={sectionRef}>
+      <div className="max-w-6xl mx-auto">
         <motion.div
-          className="text-center mb-12 sm:mb-16"
+          className="text-center mb-10 sm:mb-12"
           initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
           transition={shouldReduceMotion ? { duration: 0 } : { duration: 0.6 }}

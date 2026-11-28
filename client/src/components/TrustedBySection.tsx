@@ -23,7 +23,7 @@ export default function TrustedBySection() {
   const shouldReduceMotion = useReducedMotion();
 
   return (
-    <section className="py-16 px-6 border-y border-[#E2E8F0] overflow-hidden relative" data-testid="section-trusted-by" ref={ref}>
+    <section className="py-10 sm:py-12 px-4 sm:px-6 border-y border-[#E2E8F0] overflow-hidden relative bg-[#F8FAFC]" data-testid="section-trusted-by" ref={ref}>
       <div className="max-w-7xl mx-auto">
         <motion.p
           className="text-center text-xs text-[#475569] font-semibold uppercase tracking-widest mb-8"
@@ -35,7 +35,7 @@ export default function TrustedBySection() {
         </motion.p>
 
         <div className="relative overflow-hidden">
-          <div className="flex animate-marquee gap-8 whitespace-nowrap">
+          <div           className="flex animate-marquee gap-4 sm:gap-6 whitespace-nowrap">
             {[...companies, ...companies].map((company, index) => (
               <div
                 key={index}

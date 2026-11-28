@@ -8,8 +8,8 @@ const contacts = [
   {
     icon: Mail,
     label: 'Email',
-    value: 'Ashik@SpudBlocks.com',
-    href: 'mailto:Ashik@SpudBlocks.com',
+    value: 'ceo@spudblocks.com',
+    href: 'mailto:ceo@spudblocks.com',
     testId: 'link-email',
   },
   {
@@ -34,30 +34,30 @@ export default function ContactSection() {
   const shouldReduceMotion = useReducedMotion();
 
   return (
-    <section id="contact" className="py-24 px-6 bg-[#FFFFFF]/50 relative overflow-hidden" data-testid="section-contact" ref={ref}>
+    <section id="contact" className="py-14 sm:py-20 lg:py-24 px-4 sm:px-6 bg-white relative overflow-hidden" data-testid="section-contact" ref={ref}>
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
         <div className="absolute top-0 left-1/4 w-96 h-96 bg-[#1E3A8A]/4 rounded-full blur-[120px]" />
         <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-[#1E3A8A]/4 rounded-full blur-[100px]" />
       </div>
 
-      <div className="max-w-7xl mx-auto relative z-10">
+      <div className="max-w-6xl mx-auto relative z-10">
         <motion.div
-          className="text-center mb-16"
+          className="text-center mb-10 sm:mb-12"
           initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
           transition={{ duration: 0.6 }}
         >
           <p className="text-[#1E3A8A] text-sm font-semibold uppercase tracking-widest mb-3">Get In Touch</p>
-          <h2 className="text-4xl md:text-5xl font-bold text-[#0F172A] mb-4" style={{ letterSpacing: '-0.02em' }}>
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#0F172A] mb-4" style={{ letterSpacing: '-0.02em' }}>
             Let's Build What Comes Next
           </h2>
           <div className="w-16 h-0.5 bg-[#1E3A8A] mx-auto mb-4" />
-          <p className="text-[#475569] text-lg max-w-2xl mx-auto">
+          <p className="text-[#475569] text-base sm:text-lg max-w-2xl mx-auto">
             Bring clarity to complex challenges with system architecture, business leadership, operational focus, and thoughtful product development.
           </p>
         </motion.div>
 
-        <div className="grid lg:grid-cols-2 gap-12 max-w-5xl mx-auto">
+        <div className="grid lg:grid-cols-2 gap-6 sm:gap-8 lg:gap-10 max-w-5xl mx-auto">
           {/* Contact info */}
           <motion.div
             className="space-y-4"
@@ -74,7 +74,7 @@ export default function ContactSection() {
                   href={contact.href}
                   target={contact.href.startsWith('http') ? '_blank' : undefined}
                   rel={contact.href.startsWith('http') ? 'noopener noreferrer' : undefined}
-                  className="flex items-center gap-4 p-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] hover:border-[#1E3A8A]/30 transition-all group"
+                  className="flex items-center gap-4 p-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] hover:border-[#1E3A8A]/30 hover:shadow-sm transition-all group"
                   data-testid={contact.testId}
                 >
                   <div className="w-10 h-10 rounded-lg bg-[#1E3A8A]/10 border border-[#1E3A8A]/20 flex items-center justify-center flex-shrink-0 group-hover:bg-[#1E3A8A]/20 transition-colors">
@@ -117,7 +117,7 @@ export default function ContactSection() {
             animate={isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: 30 }}
             transition={{ duration: 0.7, delay: 0.2 }}
           >
-            <div className="p-8 rounded-2xl bg-[#F8FAFC] border border-[#E2E8F0] h-full flex flex-col justify-between">
+            <div className="p-5 sm:p-7 lg:p-8 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] h-full flex flex-col justify-between">
               <div>
                 <p className="text-xs text-[#1E3A8A] font-semibold uppercase tracking-widest mb-3">How I Add Value</p>
                 <h3 className="text-2xl font-bold text-[#0F172A] mb-4">Strategy through execution.</h3>
@@ -142,7 +142,7 @@ export default function ContactSection() {
                 className="w-full bg-[#1E3A8A] hover:bg-[#1E3A8A]/90 text-[#F8FAFC] font-semibold"
                 asChild
               >
-                <a href="mailto:Ashik@SpudBlocks.com" data-testid="button-send-email">
+                <a href="mailto:ceo@spudblocks.com" data-testid="button-send-email">
                   <Send className="w-4 h-4 mr-2" />
                   Send a Message
                 </a>

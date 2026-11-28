@@ -45,7 +45,7 @@ export default function BlockchainBackground() {
 
         ctx.beginPath();
         ctx.arc(particle.x, particle.y, particle.radius, 0, Math.PI * 2);
-        ctx.fillStyle = 'rgba(30, 58, 138, 0.4)';
+        ctx.fillStyle = 'rgba(30, 58, 138, 0.16)';
         ctx.fill();
 
         particles.forEach((otherParticle, j) => {
@@ -58,7 +58,7 @@ export default function BlockchainBackground() {
             ctx.beginPath();
             ctx.moveTo(particle.x, particle.y);
             ctx.lineTo(otherParticle.x, otherParticle.y);
-            ctx.strokeStyle = `rgba(30, 58, 138, ${0.15 * (1 - distance / 150)})`;
+            ctx.strokeStyle = `rgba(30, 58, 138, ${0.06 * (1 - distance / 150)})`;
             ctx.lineWidth = 0.5;
             ctx.stroke();
           }
@@ -82,7 +82,7 @@ export default function BlockchainBackground() {
   return (
     <canvas
       ref={canvasRef}
-      className="fixed inset-0 pointer-events-none z-0 opacity-30"
+      className="fixed inset-0 pointer-events-none z-0 opacity-15"
     />
   );
 }

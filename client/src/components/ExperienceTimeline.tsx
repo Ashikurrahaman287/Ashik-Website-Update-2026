@@ -4,6 +4,16 @@ import { CheckCircle2 } from 'lucide-react';
 
 const experiences = [
   {
+    company: 'SpudBlocks',
+    role: 'CEO',
+    period: '2018 – Present',
+    tag: 'Current',
+    color: '#1E3A8A',
+    achievements: [
+      'Leading business direction and delivery of blockchain and cryptocurrency solutions.',
+    ],
+  },
+  {
     company: 'AscendEx Exchange',
     role: 'Business Executive',
     period: 'Aug 2025 – Apr 2026',

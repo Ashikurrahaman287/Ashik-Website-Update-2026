@@ -5,6 +5,8 @@ import {
   BarChart3,
   Users,
   Code2,
+  Handshake,
+  Landmark,
 } from 'lucide-react';
 
 const services = [
@@ -38,6 +40,22 @@ const services = [
     description:
       'Guiding products from opportunity discovery through architecture, development, and continuous improvement.',
     tags: ['Product Strategy', 'Development', 'Delivery'],
+    accent: '#1E3A8A',
+  },
+  {
+    icon: Handshake,
+    title: 'Strategic Partnerships',
+    description:
+      'Structuring high-value alliances and institutional ecosystems that accelerate distribution and market reach.',
+    tags: ['Alliances', 'Ecosystem Growth', 'Negotiation'],
+    accent: '#1E3A8A',
+  },
+  {
+    icon: Landmark,
+    title: 'Venture & Advisory',
+    description:
+      'Guiding founders and leadership teams on capital readiness, governance, and long-term scaling decisions.',
+    tags: ['Venture Strategy', 'Governance', 'Advisory'],
     accent: '#1E3A8A',
   },
 ];

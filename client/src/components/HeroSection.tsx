@@ -68,8 +68,8 @@ const stats = [
   { value: 1.1, prefix: '$', suffix: 'M',   label: 'Venture Backing',          stagger: 0 },
   { value: 15,  prefix: '',  suffix: 'M+',  label: 'Active Users Served',      stagger: 200 },
   { value: 220, prefix: '',  suffix: 'K+',  label: 'Community Members',        stagger: 400 },
-  { value: 27,  prefix: '',  suffix: '',    label: 'Partnerships',             stagger: 600 },
-  { value: 20,  prefix: '',  suffix: '',    label: 'Blockchain Projects',      stagger: 800 },
+  { value: 27,  prefix: '',  suffix: '+',    label: 'Partnerships',             stagger: 600 },
+  { value: 20,  prefix: '',  suffix: '+',    label: 'Blockchain Projects',      stagger: 800 },
 ];
 
 export default function HeroSection() {

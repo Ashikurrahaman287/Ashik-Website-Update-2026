@@ -81,10 +81,10 @@ export default function Footer() {
 
         <div className="pt-6 border-t border-[#E2E8F0] flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-sm text-[#475569]">
-            © 2018–2026 Ashikur Rahaman. All Rights Reserved.
+            © 2018–2026 Ashikur Rahaman.
           </p>
           <p className="text-xs text-[#475569] uppercase tracking-wider">
-            Architecture <span className="px-1 text-[#1E3A8A]">·</span> Operations <span className="px-1 text-[#1E3A8A]">·</span> Product
+            Architecture <span className="px-1 text-[#1E3A8A]">·</span> Operations <span className="px-1 text-[#1E3A8A]">·</span> Development
           </p>
         </div>
       </div>

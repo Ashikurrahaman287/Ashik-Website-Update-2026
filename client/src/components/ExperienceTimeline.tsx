@@ -11,12 +11,17 @@ const experiences = [
     color: '#1E3A8A',
     achievements: [
       'Leads business direction and delivery of blockchain and cryptocurrency solutions.',
+      'Maintain Day to Day Operation,Handeling team.',
+         'Managed outreach to new blockchain startups',
+      'Conducted market research to identify potential Clients',
+      'Generated new business opportunities and partnership leads in the Web3 ecosystem',
+    
     ],
   },
   {
     company: 'AscendEx Exchange',
     role: 'Business Executive',
-    period: 'Aug 2025 – Apr 2026',
+    period: 'Aug 2025 – Aug 2026',
     tag: 'Exchange',
     color: '#1E3A8A',
     achievements: [
